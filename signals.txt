@@ -1,0 +1,2276 @@
+[7/19/2026 10:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  KITEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.11095
+EMA7=0.11205  EMA25=0.11258  EMA50=0.11256
+EMA25 gap: +0.016%   RSI: 33.7
+Vol: 2.7×avg   Slope: -0.085%
+Filters: 9/9 ✓
+Closed: 2026-07-19 07:00
+[7/19/2026 11:02 AM] Cross_pattern_boy: 🟢 ▲ UP  BTWUSDT  [4h]  [FRESH CROSS]
+Price: 0.06684
+EMA7=0.063673  EMA25=0.061686  EMA50=0.061599
+EMA25 gap: +0.141%   RSI: 64.8
+Vol: 1.1×avg   Slope: +0.809%
+Filters: 9/9 ✓
+Closed: 2026-07-19 04:00
+[7/19/2026 5:15 PM] Cross_pattern_boy: 🟢 ▲ UP  USUSDT  [15m]  [PRE-TOUCH]
+Price: 0.045642
+EMA7=0.045836  EMA25=0.045512  EMA50=0.045602
+EMA25 gap: -0.198%   RSI: 51.3
+Vol: 1.6×avg   Slope: +0.146%
+Filters: 9/9 ✓
+Closed: 2026-07-19 14:00
+[7/19/2026 10:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BILLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02551
+EMA7=0.02594  EMA25=0.026305  EMA50=0.026257
+EMA25 gap: +0.184%   RSI: 34.1
+Vol: 2.6×avg   Slope: -0.312%
+Filters: 9/9 ✓
+Closed: 2026-07-19 19:00
+[7/20/2026 12:15 AM] Cross_pattern_boy: 🟢 ▲ UP  TRADOORUSDT  [15m]  [PRE-TOUCH]
+Price: 0.5087
+EMA7=0.5055  EMA25=0.4966  EMA50=0.49803
+EMA25 gap: -0.285%   RSI: 69.3
+Vol: 1.9×avg   Slope: +0.441%
+Filters: 9/9 ✓
+Closed: 2026-07-19 21:00
+[7/20/2026 1:15 AM] Cross_pattern_boy: 🟢 ▲ UP  TRADOORUSDT  [15m]  [PRE-TOUCH]
+Price: 0.506
+EMA7=0.50538  EMA25=0.49904  EMA50=0.49914
+EMA25 gap: -0.019%   RSI: 61.8
+Vol: 1.8×avg   Slope: +0.311%
+Filters: 9/9 ✓
+Closed: 2026-07-19 22:00
+[7/20/2026 7:01 AM] Cross_pattern_boy: 🟢 ▲ UP  VELVETUSDT  [1h]  [PRE-TOUCH]
+Price: 0.5374
+EMA7=0.51736  EMA25=0.51393  EMA50=0.51542
+EMA25 gap: -0.289%   RSI: 67.3
+Vol: 3.5×avg   Slope: +0.077%
+Filters: 9/9 ✓
+Closed: 2026-07-20 03:00
+[7/20/2026 7:02 AM] Cross_pattern_boy: 🟢 ▲ UP  JELLYJELLYUSDT  [4h]  [PRE-TOUCH]
+Price: 0.05725
+EMA7=0.055353  EMA25=0.054187  EMA50=0.054252
+EMA25 gap: -0.121%   RSI: 66.5
+Vol: 1.4×avg   Slope: +0.414%
+Filters: 9/9 ✓
+Closed: 2026-07-20 00:00
+[7/20/2026 7:16 AM] Cross_pattern_boy: 🟢 ▲ UP  SOLVUSDT  [15m]  [PRE-TOUCH]
+Price: 0.00266
+EMA7=0.0026407  EMA25=0.0026247  EMA50=0.002631
+EMA25 gap: -0.239%   RSI: 63.6
+Vol: 2.8×avg   Slope: +0.102%
+Filters: 9/9 ✓
+Closed: 2026-07-20 04:00
+[7/20/2026 11:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ENAUSDT  [4h]  [PRE-TOUCH]
+Price: 0.07963
+EMA7=0.080044  EMA25=0.080856  EMA50=0.08084
+EMA25 gap: +0.019%   RSI: 41.0
+Vol: 1.5×avg   Slope: -0.244%
+Filters: 9/9 ✓
+Closed: 2026-07-20 04:00
+[7/20/2026 12:45 PM] Cross_pattern_boy: 🟢 ▲ UP  BULLAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.009633
+EMA7=0.0094831  EMA25=0.0092504  EMA50=0.0092656
+EMA25 gap: -0.164%   RSI: 65.3
+Vol: 1.5×avg   Slope: +0.762%
+Filters: 9/9 ✓
+Closed: 2026-07-20 09:30
+[7/20/2026 1:16 PM] Cross_pattern_boy: 🔴 ▼ DOWN  JELLYJELLYUSDT  [15m]  [PRE-TOUCH]
+Price: 0.05455
+EMA7=0.055569  EMA25=0.056344  EMA50=0.056292
+EMA25 gap: +0.093%   RSI: 29.6
+Vol: 1.0×avg   Slope: -0.320%
+Filters: 9/9 ✓
+Closed: 2026-07-20 10:00
+[7/20/2026 6:16 PM] Cross_pattern_boy: 🟢 ▲ UP  BILLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02536
+EMA7=0.024842  EMA25=0.024621  EMA50=0.02464
+EMA25 gap: -0.075%   RSI: 67.2
+Vol: 4.1×avg   Slope: +0.230%
+Filters: 9/9 ✓
+Closed: 2026-07-20 15:00
+[7/20/2026 6:31 PM] Cross_pattern_boy: 🟢 ▲ UP  BILLUSDT  [15m]  [FRESH CROSS]
+Price: 0.02517
+EMA7=0.024924  EMA25=0.024663  EMA50=0.024661
+EMA25 gap: +0.012%   RSI: 61.8
+Vol: 1.6×avg   Slope: +0.276%
+Filters: 9/9 ✓
+Closed: 2026-07-20 15:15
+[7/20/2026 7:15 PM] Cross_pattern_boy: 🟢 ▲ UP  ARIAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02587
+EMA7=0.025529  EMA25=0.025381  EMA50=0.025419
+EMA25 gap: -0.151%   RSI: 60.6
+Vol: 2.3×avg   Slope: +0.124%
+Filters: 9/9 ✓
+Closed: 2026-07-20 16:00
+[7/20/2026 7:45 PM] Cross_pattern_boy: 🟢 ▲ UP  ARIAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02596
+EMA7=0.025684  EMA25=0.025454  EMA50=0.025454
+EMA25 gap: -0.002%   RSI: 61.4
+Vol: 2.2×avg   Slope: +0.170%
+Filters: 9/9 ✓
+Closed: 2026-07-20 16:30
+[7/20/2026 11:01 PM] Cross_pattern_boy: 🟢 ▲ UP  ONDOUSDT  [1h]  [PRE-TOUCH]
+Price: 0.356
+EMA7=0.35336  EMA25=0.34933  EMA50=0.34986
+EMA25 gap: -0.149%   RSI: 62.7
+Vol: 1.6×avg   Slope: +0.324%
+Filters: 9/9 ✓
+Closed: 2026-07-20 19:00
+[7/20/2026 11:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SOXLUSDT  [15m]  [FRESH CROSS]
+Price: 136.1
+EMA7=138.13  EMA25=140.49  EMA50=140.58
+EMA25 gap: -0.064%   RSI: 33.1
+Vol: 1.6×avg   Slope: -0.512%
+Filters: 9/9 ✓
+Closed: 2026-07-20 20:00
+[7/21/2026 1:01 AM] Cross_pattern_boy: 🟢 ▲ UP  ONDOUSDT  [1h]  [PRE-TOUCH]
+Price: 0.3543
+EMA7=0.35415  EMA25=0.35021  EMA50=0.35027
+EMA25 gap: -0.018%   RSI: 58.5
+Vol: 1.5×avg   Slope: +0.346%
+Filters: 9/9 ✓
+Closed: 2026-07-20 21:00
+[7/21/2026 1:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CHZUSDT  [15m]  [PRE-TOUCH]
+Price: 0.01514
+EMA7=0.015189  EMA25=0.015259  EMA50=0.015233
+EMA25 gap: +0.168%   RSI: 35.3
+Vol: 2.0×avg   Slope: -0.063%
+Filters: 9/9 ✓
+Closed: 2026-07-20 22:30
+[7/21/2026 2:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CHZUSDT  [15m]  [PRE-TOUCH]
+Price: 0.01513
+EMA7=0.015167  EMA25=0.015241  EMA50=0.015226
+EMA25 gap: +0.100%   RSI: 35.0
+Vol: 1.9×avg   Slope: -0.109%
+Filters: 9/9 ✓
+Closed: 2026-07-20 23:00
+[7/21/2026 2:46 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CHZUSDT  [15m]  [PRE-TOUCH]
+Price: 0.01509
+EMA7=0.015141  EMA25=0.015222  EMA50=0.015217
+EMA25 gap: +0.030%   RSI: 31.4
+Vol: 1.8×avg   Slope: -0.131%
+Filters: 9/9 ✓
+Closed: 2026-07-20 23:30
+[7/21/2026 3:15 AM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [15m]  [FRESH CROSS]
+Price: 0.0017513
+EMA7=0.0017129  EMA25=0.0016985  EMA50=0.0016984
+EMA25 gap: +0.009%   RSI: 62.5
+Vol: 4.6×avg   Slope: +0.146%
+Filters: 9/9 ✓
+Closed: 2026-07-21 00:00
+[7/21/2026 5:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  KITEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.11269
+EMA7=0.11349  EMA25=0.1143  EMA50=0.11428
+EMA25 gap: +0.018%   RSI: 34.4
+Vol: 1.5×avg   Slope: -0.150%
+Filters: 9/9 ✓
+Closed: 2026-07-21 02:00
+[7/21/2026 7:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  TLMUSDT  [1h]  [FRESH CROSS]
+Price: 0.001776
+EMA7=0.0018021  EMA25=0.0019113  EMA50=0.0019114
+EMA25 gap: -0.003%   RSI: 33.6
+Vol: 1.2×avg   Slope: -1.474%
+Filters: 9/9 ✓
+Closed: 2026-07-21 03:00
+[7/21/2026 9:01 PM] Cross_pattern_boy: 🟢 ▲ UP  ESPORTSUSDT  [1h]  [FRESH CROSS]
+Price: 0.02745
+EMA7=0.027033  EMA25=0.024255  EMA50=0.024191
+EMA25 gap: +0.266%   RSI: 65.6
+Vol: 1.1×avg   Slope: +3.308%
+Filters: 9/9 ✓
+Closed: 2026-07-21 17:00
+[7/22/2026 3:16 AM] Cross_pattern_boy: 🟢 ▲ UP  METUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1607
+EMA7=0.16018  EMA25=0.1592  EMA50=0.15964
+EMA25 gap: -0.275%   RSI: 60.2
+Vol: 3.1×avg   Slope: +0.067%
+Filters: 9/9 ✓
+Closed: 2026-07-22 00:00
+[7/22/2026 3:46 AM] Cross_pattern_boy: 🟢 ▲ UP  METUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1606
+EMA7=0.1604  EMA25=0.15942  EMA50=0.15972
+EMA25 gap: -0.188%   RSI: 59.1
+Vol: 1.0×avg   Slope: +0.115%
+Filters: 9/9 ✓
+Closed: 2026-07-22 00:30
+[7/22/2026 5:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  EVAAUSDT  [1h]  [PRE-TOUCH]
+Price: 0.8693
+EMA7=0.88272  EMA25=0.8973  EMA50=0.89558
+EMA25 gap: +0.191%   RSI: 39.7
+Vol: 1.0×avg   Slope: -0.344%
+Filters: 9/9 ✓
+Closed: 2026-07-22 01:00
+[7/22/2026 7:15 AM] Cross_pattern_boy: 🟢 ▲ UP  BANKUSDT  [15m]  [FRESH CROSS]
+Price: 0.19922
+EMA7=0.18604  EMA25=0.17828  EMA50=0.17797
+EMA25 gap: +0.169%   RSI: 69.1
+Vol: 1.2×avg   Slope: +1.206%
+Filters: 9/9 ✓
+Closed: 2026-07-22 04:00
+[7/22/2026 9:01 AM] Cross_pattern_boy: 🟢 ▲ UP  USUSDT  [1h]  [PRE-TOUCH]
+Price: 0.043304
+EMA7=0.042572  EMA25=0.041738  EMA50=0.041817
+EMA25 gap: -0.190%   RSI: 66.0
+Vol: 4.3×avg   Slope: +0.517%
+Filters: 9/9 ✓
+Closed: 2026-07-22 05:00
+[7/22/2026 12:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  NIGHTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02195
+EMA7=0.022298  EMA25=0.022761  EMA50=0.022716
+EMA25 gap: +0.200%   RSI: 31.9
+Vol: 1.7×avg   Slope: -0.458%
+Filters: 9/9 ✓
+Closed: 2026-07-22 09:00
+[7/22/2026 12:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  NIGHTUSDT  [15m]  [FRESH CROSS]
+Price: 0.02219
+EMA7=0.022215  EMA25=0.022663  EMA50=0.022668
+EMA25 gap: -0.022%   RSI: 38.7
+Vol: 1.0×avg   Slope: -0.453%
+Filters: 9/9 ✓
+Closed: 2026-07-22 09:30
+[7/22/2026 1:01 PM] Cross_pattern_boy: 🟢 ▲ UP  1000XECUSDT  [1h]  [PRE-TOUCH]
+Price: 0.007761
+EMA7=0.0078712  EMA25=0.007627  EMA50=0.0076401
+EMA25 gap: -0.171%   RSI: 55.4
+Vol: 1.7×avg   Slope: +1.001%
+Filters: 9/9 ✓
+Closed: 2026-07-22 09:00
+[7/22/2026 3:01 PM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [1h]  [FRESH CROSS]
+Price: 0.0018271
+EMA7=0.0017336  EMA25=0.001697  EMA50=0.0016958
+EMA25 gap: +0.069%   RSI: 59.1
+Vol: 3.6×avg   Slope: +0.797%
+Filters: 9/9 ✓
+Closed: 2026-07-22 11:00
+[7/22/2026 3:01 PM] Cross_pattern_boy: 🟢 ▲ UP  1000XECUSDT  [1h]  [FRESH CROSS]
+Price: 0.007846
+EMA7=0.0078468  EMA25=0.0076544  EMA50=0.0076533
+EMA25 gap: +0.015%   RSI: 58.2
+Vol: 1.1×avg   Slope: +0.565%
+Filters: 9/9 ✓
+Closed: 2026-07-22 11:00
+[7/22/2026 3:02 PM] Cross_pattern_boy: 🟢 ▲ UP  AMDUSDT  [4h]  [FRESH CROSS]
+Price: 531.82
+EMA7=532.96  EMA25=518.37  EMA50=518.1
+EMA25 gap: +0.051%   RSI: 60.1
+Vol: 2.2×avg   Slope: +0.930%
+Filters: 9/9 ✓
+Closed: 2026-07-22 08:00
+[7/22/2026 3:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  LABUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1475
+EMA7=0.1502  EMA25=0.1534  EMA50=0.1534
+EMA25 gap: +0.006%   RSI: 41.1
+Vol: 3.0×avg   Slope: -0.426%
+Filters: 9/9 ✓
+Closed: 2026-07-22 12:00
+[7/22/2026 5:15 PM] Cross_pattern_boy: 🟢 ▲ UP  ZHIPUUSDT  [15m]  [PRE-TOUCH]
+Price: 151.14
+EMA7=150.47  EMA25=149.58  EMA50=149.92
+EMA25 gap: -0.226%   RSI: 59.6
+Vol: 1.0×avg   Slope: +0.082%
+Filters: 9/9 ✓
+Closed: 2026-07-22 14:00
+[7/22/2026 5:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  1000XECUSDT  [15m]  [PRE-TOUCH]
+Price: 0.007683
+EMA7=0.0077363  EMA25=0.0078044  EMA50=0.0077915
+EMA25 gap: +0.167%   RSI: 36.2
+Vol: 1.9×avg   Slope: -0.161%
+Filters: 9/9 ✓
+Closed: 2026-07-22 14:30
+[7/22/2026 6:15 PM] Cross_pattern_boy: 🟢 ▲ UP  ZHIPUUSDT  [15m]  [PRE-TOUCH]
+Price: 152.62
+EMA7=151.15  EMA25=150.06  EMA50=150.12
+EMA25 gap: -0.044%   RSI: 65.9
+Vol: 2.3×avg   Slope: +0.169%
+Filters: 9/9 ✓
+Closed: 2026-07-22 15:00
+[7/22/2026 6:45 PM] Cross_pattern_boy: 🟢 ▲ UP  SKHYUSDT  [15m]  [PRE-TOUCH]
+Price: 167.42
+EMA7=166.86  EMA25=164.7  EMA50=164.88
+EMA25 gap: -0.106%   RSI: 62.6
+Vol: 1.2×avg   Slope: +0.307%
+Filters: 9/9 ✓
+Closed: 2026-07-22 15:30
+[7/22/2026 8:45 PM] Cross_pattern_boy: 🟢 ▲ UP  SKHYNIXUSDT  [15m]  [PRE-TOUCH]
+Price: 1268.77
+EMA7=1273.9  EMA25=1265.7  EMA50=1267.5
+EMA25 gap: -0.139%   RSI: 52.7
+Vol: 0.9×avg   Slope: +0.119%
+Filters: 9/9 ✓
+Closed: 2026-07-22 17:30
+[7/23/2026 1:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  BCHUSDT  [1h]  [FRESH CROSS]
+Price: 219.84
+EMA7=219.91  EMA25=221.16  EMA50=221.17
+EMA25 gap: -0.002%   RSI: 37.6
+Vol: 1.1×avg   Slope: -0.150%
+Filters: 9/9 ✓
+Closed: 2026-07-22 21:00
+[7/23/2026 3:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  1000BONKUSDT  [1h]  [PRE-TOUCH]
+Price: 0.002998
+EMA7=0.0030284  EMA25=0.0030485  EMA50=0.0030438
+EMA25 gap: +0.155%   RSI: 39.1
+Vol: 1.6×avg   Slope: -0.259%
+Filters: 9/9 ✓
+Closed: 2026-07-22 23:00
+[7/23/2026 3:03 AM] Cross_pattern_boy: 🔴 ▼ DOWN  XLMUSDT  [1d]  [FRESH CROSS]
+Price: 0.18736
+EMA7=0.18737  EMA25=0.18924  EMA50=0.18928
+EMA25 gap: -0.019%   RSI: 47.9
+Vol: 1.1×avg   Slope: -0.174%
+Filters: 9/9 ✓
+Closed: 2026-07-22 00:00
+[7/23/2026 5:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  1000BONKUSDT  [1h]  [FRESH CROSS]
+Price: 0.002971
+EMA7=0.0030065  EMA25=0.0030382  EMA50=0.0030388
+EMA25 gap: -0.019%   RSI: 34.9
+Vol: 1.5×avg   Slope: -0.296%
+Filters: 9/9 ✓
+Closed: 2026-07-23 01:00
+[7/23/2026 5:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DOTUSDT  [1h]  [PRE-TOUCH]
+Price: 0.8317
+EMA7=0.83654  EMA25=0.84078  EMA50=0.84071
+EMA25 gap: +0.009%   RSI: 31.8
+Vol: 1.6×avg   Slope: -0.129%
+Filters: 9/9 ✓
+Closed: 2026-07-23 01:00
+[7/23/2026 9:01 AM] Cross_pattern_boy: 🟢 ▲ UP  TLMUSDT  [1h]  [PRE-TOUCH]
+Price: 0.001801
+EMA7=0.0017933  EMA25=0.0017786  EMA50=0.0017809
+EMA25 gap: -0.124%   RSI: 53.1
+Vol: 2.4×avg   Slope: +0.095%
+Filters: 9/9 ✓
+Closed: 2026-07-23 05:00
+[7/23/2026 9:45 AM] Cross_pattern_boy: 🟢 ▲ UP  CRCLUSDT  [15m]  [PRE-TOUCH]
+Price: 67.39
+EMA7=67.137  EMA25=66.871  EMA50=66.944
+EMA25 gap: -0.110%   RSI: 68.4
+Vol: 3.8×avg   Slope: +0.065%
+Filters: 9/9 ✓
+Closed: 2026-07-23 06:30
+[7/23/2026 11:01 AM] Cross_pattern_boy: 🟢 ▲ UP  TLMUSDT  [1h]  [FRESH CROSS]
+Price: 0.001821
+EMA7=0.0018015  EMA25=0.0017834  EMA50=0.0017831
+EMA25 gap: +0.015%   RSI: 55.6
+Vol: 1.9×avg   Slope: +0.189%
+Filters: 9/9 ✓
+Closed: 2026-07-23 07:00
+[7/23/2026 11:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  LITUSDT  [1h]  [PRE-TOUCH]
+Price: 2.2278
+EMA7=2.2776  EMA25=2.2962  EMA50=2.2908
+EMA25 gap: +0.233%   RSI: 32.5
+Vol: 4.0×avg   Slope: -0.142%
+Filters: 9/9 ✓
+Closed: 2026-07-23 07:00
+[7/23/2026 1:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  LITUSDT  [1h]  [FRESH CROSS]
+Price: 2.2252
+EMA7=2.2549  EMA25=2.2858  EMA50=2.2858
+EMA25 gap: -0.004%   RSI: 32.0
+Vol: 1.3×avg   Slope: -0.377%
+Filters: 9/9 ✓
+Closed: 2026-07-23 09:00
+[7/23/2026 1:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  RKLBUSDT  [1h]  [PRE-TOUCH]
+Price: 69.35
+EMA7=69.647  EMA25=70.216  EMA50=70.115
+EMA25 gap: +0.145%   RSI: 38.0
+Vol: 1.3×avg   Slope: -0.154%
+Filters: 9/9 ✓
+Closed: 2026-07-23 09:00
+[7/23/2026 3:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  RKLBUSDT  [1h]  [PRE-TOUCH]
+Price: 68.83
+EMA7=69.383  EMA25=70.047  EMA50=70.035
+EMA25 gap: +0.017%   RSI: 33.0
+Vol: 2.6×avg   Slope: -0.242%
+Filters: 9/9 ✓
+Closed: 2026-07-23 11:00
+[7/23/2026 3:16 PM] Cross_pattern_boy: 🔴 ▼ DOWN  OUSDT  [15m]  [FRESH CROSS]
+Price: 0.5927
+EMA7=0.60579  EMA25=0.61944  EMA50=0.61979
+EMA25 gap: -0.057%   RSI: 37.5
+Vol: 1.7×avg   Slope: -0.599%
+Filters: 9/9 ✓
+Closed: 2026-07-23 12:00
+[7/23/2026 3:52 PM] Cross_pattern_boy: 🔴 ▼ DOWN  NOKUSDT  [1h]  [PRE-TOUCH]
+Price: 10.33
+EMA7=10.497  EMA25=10.629  EMA50=10.599
+EMA25 gap: +0.282%   RSI: 43.3
+Vol: 2.7×avg   Slope: -0.395%
+Filters: 9/9 ✓
+Closed: 2026-07-23 11:00
+[7/23/2026 4:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ARMUSDT  [1h]  [PRE-TOUCH]
+Price: 275.94
+EMA7=281.55  EMA25=283.5  EMA50=282.86
+EMA25 gap: +0.226%   RSI: 30.3
+Vol: 2.2×avg   Slope: -0.084%
+Filters: 9/9 ✓
+Closed: 2026-07-23 12:00
+[7/23/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  NOKUSDT  [1h]  [FRESH CROSS]
+Price: 10.03
+EMA7=10.342  EMA25=10.559  EMA50=10.565
+EMA25 gap: -0.059%   RSI: 37.8
+Vol: 3.2×avg   Slope: -0.757%
+Filters: 9/9 ✓
+Closed: 2026-07-23 13:00
+[7/23/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ARMUSDT  [1h]  [PRE-TOUCH]
+Price: 279.9
+EMA7=281.14  EMA25=283.22  EMA50=282.74
+EMA25 gap: +0.170%   RSI: 42.2
+Vol: 5.2×avg   Slope: -0.137%
+Filters: 9/9 ✓
+Closed: 2026-07-23 13:00
+[7/23/2026 7:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ARMUSDT  [1h]  [PRE-TOUCH]
+Price: 278.07
+EMA7=280.15  EMA25=282.59  EMA50=282.45
+EMA25 gap: +0.050%   RSI: 38.7
+Vol: 1.8×avg   Slope: -0.263%
+Filters: 9/9 ✓
+Closed: 2026-07-23 15:00
+[7/23/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INTCUSDT  [1h]  [PRE-TOUCH]
+Price: 99.77
+EMA7=101.76  EMA25=103  EMA50=102.81
+EMA25 gap: +0.180%   RSI: 31.1
+Vol: 1.8×avg   Slope: -0.301%
+Filters: 9/9 ✓
+Closed: 2026-07-23 17:00
+[7/23/2026 9:52 PM] Cross_pattern_boy: 🟢 ▲ UP  PROMUSDT  [1h]  [PRE-TOUCH]
+Price: 1.678
+EMA7=1.633  EMA25=1.5757  EMA50=1.5784
+EMA25 gap: -0.173%   RSI: 63.1
+Vol: 2.6×avg   Slope: +0.934%
+Filters: 9/9 ✓
+Closed: 2026-07-23 17:00
+[7/23/2026 10:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SKHYUSDT  [15m]  [PRE-TOUCH]
+Price: 167.93
+EMA7=170.95  EMA25=172.26  EMA50=172.21
+EMA25 gap: +0.025%   RSI: 33.0
+Vol: 2.1×avg   Slope: -0.177%
+Filters: 9/9 ✓
+Closed: 2026-07-23 19:00
+[7/23/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INTCUSDT  [1h]  [FRESH CROSS]
+Price: 100.25
+EMA7=100.97  EMA25=102.54  EMA50=102.59
+EMA25 gap: -0.046%   RSI: 35.8
+Vol: 2.2×avg   Slope: -0.462%
+Filters: 9/9 ✓
+Closed: 2026-07-23 19:00
+[7/24/2026 5:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  LABUSDT  [1h]  [PRE-TOUCH]
+Price: 0.1509
+EMA7=0.15134  EMA25=0.15373  EMA50=0.15359
+EMA25 gap: +0.093%   RSI: 44.4
+Vol: 1.2×avg   Slope: -0.417%
+Filters: 9/9 ✓
+Closed: 2026-07-24 01:00
+[7/24/2026 7:45 AM] Cross_pattern_boy: 🟢 ▲ UP  ERAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.09683
+EMA7=0.097421  EMA25=0.096647  EMA50=0.096665
+EMA25 gap: -0.018%   RSI: 51.1
+Vol: 0.9×avg   Slope: +0.149%
+Filters: 9/9 ✓
+Closed: 2026-07-24 04:30
+[7/24/2026 9:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SOXLUSDT  [1h]  [PRE-TOUCH]
+Price: 152.8
+EMA7=153.92  EMA25=156.5  EMA50=156.11
+EMA25 gap: +0.251%   RSI: 41.0
+Vol: 1.0×avg   Slope: -0.474%
+Filters: 9/9 ✓
+Closed: 2026-07-24 05:00
+[7/24/2026 9:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DRAMUSDT  [1h]  [FRESH CROSS]
+Price: 56.07
+EMA7=56.644  EMA25=57.674  EMA50=57.698
+EMA25 gap: -0.043%   RSI: 30.2
+Vol: 1.8×avg   Slope: -0.539%
+Filters: 9/9 ✓
+Closed: 2026-07-24 05:00
+[7/24/2026 12:16 PM] Cross_pattern_boy: 🟢 ▲ UP  ERAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.09675
+EMA7=0.096511  EMA25=0.09618  EMA50=0.096305
+EMA25 gap: -0.130%   RSI: 54.5
+Vol: 1.3×avg   Slope: +0.133%
+Filters: 9/9 ✓
+Closed: 2026-07-24 09:00
+[7/24/2026 1:16 PM] Cross_pattern_boy: 🟢 ▲ UP  TLMUSDT  [15m]  [PRE-TOUCH]
+Price: 0.001763
+EMA7=0.0017405  EMA25=0.0017207  EMA50=0.0017238
+EMA25 gap: -0.179%   RSI: 67.2
+Vol: 1.9×avg   Slope: +0.362%
+Filters: 9/9 ✓
+Closed: 2026-07-24 10:00
+[7/24/2026 1:45 PM] Cross_pattern_boy: 🟢 ▲ UP  CLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.12143
+EMA7=0.12122  EMA25=0.12058  EMA50=0.12069
+EMA25 gap: -0.090%   RSI: 56.0
+Vol: 1.5×avg   Slope: +0.111%
+Filters: 9/9 ✓
+Closed: 2026-07-24 10:30
+[7/24/2026 4:02 PM] Cross_pattern_boy: 🟢 ▲ UP  APRUSDT  [1h]  [FRESH CROSS]
+Price: 0.2191
+EMA7=0.21162  EMA25=0.19855  EMA50=0.19853
+EMA25 gap: +0.013%   RSI: 69.4
+Vol: 1.1×avg   Slope: +1.867%
+Filters: 9/9 ✓
+Closed: 2026-07-24 12:00
+[7/24/2026 4:15 PM] Cross_pattern_boy: 🟢 ▲ UP  WLFIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.05794
+EMA7=0.05768  EMA25=0.057298  EMA50=0.057434
+EMA25 gap: -0.238%   RSI: 66.5
+Vol: 1.3×avg   Slope: +0.112%
+Filters: 9/9 ✓
+Closed: 2026-07-24 13:00
+[7/24/2026 4:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INJUSDT  [15m]  [PRE-TOUCH]
+Price: 5.226
+EMA7=5.2972  EMA25=5.33  EMA50=5.3197
+EMA25 gap: +0.195%   RSI: 30.3
+Vol: 3.1×avg   Slope: -0.078%
+Filters: 9/9 ✓
+Closed: 2026-07-24 13:00
+[7/24/2026 4:45 PM] Cross_pattern_boy: 🟢 ▲ UP  WLFIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0581
+EMA7=0.057838  EMA25=0.057406  EMA50=0.05748
+EMA25 gap: -0.129%   RSI: 69.2
+Vol: 1.4×avg   Slope: +0.140%
+Filters: 9/9 ✓
+Closed: 2026-07-24 13:30
+[7/24/2026 4:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INJUSDT  [15m]  [PRE-TOUCH]
+Price: 5.227
+EMA7=5.2665  EMA25=5.3148  EMA50=5.3125
+EMA25 gap: +0.043%   RSI: 30.5
+Vol: 1.9×avg   Slope: -0.259%
+Filters: 9/9 ✓
+Closed: 2026-07-24 13:30
+[7/24/2026 6:16 PM] Cross_pattern_boy: 🟢 ▲ UP  WLFIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.058
+EMA7=0.05776  EMA25=0.057534  EMA50=0.057536
+EMA25 gap: -0.004%   RSI: 61.7
+Vol: 1.9×avg   Slope: +0.055%
+Filters: 9/9 ✓
+Closed: 2026-07-24 15:00
+[7/24/2026 7:16 PM] Cross_pattern_boy: 🟢 ▲ UP  UBUSDT  [15m]  [PRE-TOUCH]
+Price: 0.12277
+EMA7=0.12021  EMA25=0.11744  EMA50=0.11765
+EMA25 gap: -0.179%   RSI: 67.7
+Vol: 2.0×avg   Slope: +0.668%
+Filters: 9/9 ✓
+Closed: 2026-07-24 16:00
+[7/24/2026 7:45 PM] Cross_pattern_boy: 🟢 ▲ UP  PROMUSDT  [15m]  [PRE-TOUCH]
+Price: 1.731
+EMA7=1.6984  EMA25=1.66  EMA50=1.6628
+EMA25 gap: -0.169%   RSI: 65.3
+Vol: 1.6×avg   Slope: +0.543%
+Filters: 9/9 ✓
+Closed: 2026-07-24 16:30
+[7/24/2026 11:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  HOMEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.006425
+EMA7=0.0064994  EMA25=0.0066086  EMA50=0.0065918
+EMA25 gap: +0.255%   RSI: 30.7
+Vol: 1.6×avg   Slope: -0.377%
+Filters: 9/9 ✓
+Closed: 2026-07-24 20:00
+[7/25/2026 3:16 AM] Cross_pattern_boy: 🟢 ▲ UP  USUSDT  [15m]  [PRE-TOUCH]
+Price: 0.047982
+EMA7=0.047892  EMA25=0.047668  EMA50=0.047705
+EMA25 gap: -0.078%   RSI: 56.5
+Vol: 3.0×avg   Slope: +0.113%
+Filters: 9/9 ✓
+Closed: 2026-07-25 00:00
+[7/25/2026 3:46 AM] Cross_pattern_boy: 🟢 ▲ UP  USUSDT  [15m]  [PRE-TOUCH]
+Price: 0.047716
+EMA7=0.04786  EMA25=0.047693  EMA50=0.047715
+EMA25 gap: -0.048%   RSI: 50.6
+Vol: 1.2×avg   Slope: +0.089%
+Filters: 9/9 ✓
+Closed: 2026-07-25 00:30
+[7/25/2026 8:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  LABUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1521
+EMA7=0.15494  EMA25=0.15793  EMA50=0.15767
+EMA25 gap: +0.166%   RSI: 35.9
+Vol: 1.6×avg   Slope: -0.592%
+Filters: 9/9 ✓
+Closed: 2026-07-25 05:30
+[7/25/2026 9:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  TLMUSDT  [15m]  [FRESH CROSS]
+Price: 0.001768
+EMA7=0.0017877  EMA25=0.001809  EMA50=0.0018094
+EMA25 gap: -0.022%   RSI: 37.6
+Vol: 2.0×avg   Slope: -0.277%
+Filters: 9/9 ✓
+Closed: 2026-07-25 06:00
+[7/25/2026 9:54 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ALGOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08389
+EMA7=0.084288  EMA25=0.084881  EMA50=0.084845
+EMA25 gap: +0.043%   RSI: 32.6
+Vol: 1.4×avg   Slope: -0.168%
+Filters: 9/9 ✓
+Closed: 2026-07-25 06:30
+[7/25/2026 1:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BILLUSDT  [1h]  [PRE-TOUCH]
+Price: 0.02775
+EMA7=0.027499  EMA25=0.028335  EMA50=0.028272
+EMA25 gap: +0.225%   RSI: 43.8
+Vol: 2.3×avg   Slope: -0.825%
+Filters: 9/9 ✓
+Closed: 2026-07-25 09:00
+[7/25/2026 3:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BILLUSDT  [1h]  [FRESH CROSS]
+Price: 0.02721
+EMA7=0.027487  EMA25=0.028212  EMA50=0.028213
+EMA25 gap: -0.003%   RSI: 39.5
+Vol: 1.4×avg   Slope: -0.591%
+Filters: 9/9 ✓
+Closed: 2026-07-25 11:00
+[7/25/2026 4:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  B2USDT  [15m]  [PRE-TOUCH]
+Price: 0.4135
+EMA7=0.42915  EMA25=0.44537  EMA50=0.44524
+EMA25 gap: +0.030%   RSI: 32.0
+Vol: 1.2×avg   Slope: -0.731%
+Filters: 9/9 ✓
+Closed: 2026-07-25 13:00
+[7/25/2026 4:16 PM] Cross_pattern_boy: 🟢 ▲ UP  APRUSDT  [15m]  [PRE-TOUCH]
+Price: 0.2004
+EMA7=0.19944  EMA25=0.19803  EMA50=0.19824
+EMA25 gap: -0.103%   RSI: 59.9
+Vol: 1.3×avg   Slope: +0.140%
+Filters: 9/9 ✓
+Closed: 2026-07-25 13:00
+[7/25/2026 5:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 4.393
+EMA7=4.3288  EMA25=4.6421  EMA50=4.6396
+EMA25 gap: +0.055%   RSI: 45.1
+Vol: 1.0×avg   Slope: -1.493%
+Filters: 9/9 ✓
+Closed: 2026-07-25 14:00
+[7/25/2026 5:45 PM] Cross_pattern_boy: 🟢 ▲ UP  XPLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08385
+EMA7=0.083608  EMA25=0.083237  EMA50=0.083249
+EMA25 gap: -0.014%   RSI: 61.3
+Vol: 1.1×avg   Slope: +0.122%
+Filters: 9/9 ✓
+Closed: 2026-07-25 14:30
+[7/25/2026 7:02 PM] Cross_pattern_boy: 🟢 ▲ UP  APRUSDT  [1h]  [PRE-TOUCH]
+Price: 0.2068
+EMA7=0.20199  EMA25=0.20019  EMA50=0.20021
+EMA25 gap: -0.010%   RSI: 59.9
+Vol: 1.3×avg   Slope: +0.320%
+Filters: 9/9 ✓
+Closed: 2026-07-25 15:00
+[7/25/2026 7:15 PM] Cross_pattern_boy: 🟢 ▲ UP  REUSDT  [15m]  [PRE-TOUCH]
+Price: 0.5738
+EMA7=0.57344  EMA25=0.56848  EMA50=0.56971
+EMA25 gap: -0.217%   RSI: 54.4
+Vol: 1.1×avg   Slope: +0.235%
+Filters: 9/9 ✓
+Closed: 2026-07-25 16:00
+[7/25/2026 7:45 PM] Cross_pattern_boy: 🟢 ▲ UP  REUSDT  [15m]  [PRE-TOUCH]
+Price: 0.5742
+EMA7=0.57332  EMA25=0.56915  EMA50=0.56997
+EMA25 gap: -0.143%   RSI: 54.6
+Vol: 1.0×avg   Slope: +0.181%
+Filters: 9/9 ✓
+Closed: 2026-07-25 16:30
+[7/25/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [1h]  [FRESH CROSS]
+Price: 0.08521
+EMA7=0.091768  EMA25=0.098989  EMA50=0.099228
+EMA25 gap: -0.241%   RSI: 29.5
+Vol: 1.9×avg   Slope: -2.055%
+Filters: 9/9 ✓
+Closed: 2026-07-25 17:00
+[7/25/2026 11:46 PM] Cross_pattern_boy: 🟢 ▲ UP  HEMIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.00504
+EMA7=0.0050172  EMA25=0.0049835  EMA50=0.0049919
+EMA25 gap: -0.169%   RSI: 61.3
+Vol: 1.1×avg   Slope: +0.151%
+Filters: 9/9 ✓
+Closed: 2026-07-25 20:30
+[7/26/2026 12:16 AM] Cross_pattern_boy: 🟢 ▲ UP  HEMIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.005042
+EMA7=0.0050305  EMA25=0.0049931  EMA50=0.0049963
+EMA25 gap: -0.064%   RSI: 60.3
+Vol: 1.2×avg   Slope: +0.197%
+Filters: 9/9 ✓
+Closed: 2026-07-25 21:00
+[7/26/2026 1:45 AM] Cross_pattern_boy: 🟢 ▲ UP  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 4.925
+EMA7=4.6869  EMA25=4.5036  EMA50=4.5109
+EMA25 gap: -0.161%   RSI: 69.0
+Vol: 2.2×avg   Slope: +1.251%
+Filters: 9/9 ✓
+Closed: 2026-07-25 22:30
+[7/26/2026 1:45 AM] Cross_pattern_boy: 🟢 ▲ UP  SLXUSDT  [15m]  [PRE-TOUCH]
+Price: 0.12049
+EMA7=0.11948  EMA25=0.11882  EMA50=0.11899
+EMA25 gap: -0.144%   RSI: 66.3
+Vol: 3.1×avg   Slope: +0.125%
+Filters: 9/9 ✓
+Closed: 2026-07-25 22:30
+[7/26/2026 2:15 AM] Cross_pattern_boy: 🟢 ▲ UP  SLXUSDT  [15m]  [PRE-TOUCH]
+Price: 0.11916
+EMA7=0.11959  EMA25=0.11896  EMA50=0.11905
+EMA25 gap: -0.075%   RSI: 51.9
+Vol: 2.1×avg   Slope: +0.175%
+Filters: 9/9 ✓
+Closed: 2026-07-25 23:00
+[7/26/2026 5:01 AM] Cross_pattern_boy: 🟢 ▲ UP  VELVETUSDT  [1h]  [PRE-TOUCH]
+Price: 0.4983
+EMA7=0.47601  EMA25=0.45841  EMA50=0.45852
+EMA25 gap: -0.024%   RSI: 67.6
+Vol: 2.6×avg   Slope: +1.186%
+Filters: 9/9 ✓
+Closed: 2026-07-26 01:00
+[7/26/2026 9:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  GWEIUSDT  [1h]  [FRESH CROSS]
+Price: 0.02186
+EMA7=0.023341  EMA25=0.024113  EMA50=0.024128
+EMA25 gap: -0.063%   RSI: 33.7
+Vol: 1.3×avg   Slope: -0.749%
+Filters: 9/9 ✓
+Closed: 2026-07-26 05:00
+[7/26/2026 9:15 AM] Cross_pattern_boy: 🟢 ▲ UP  B2USDT  [15m]  [PRE-TOUCH]
+Price: 0.4349
+EMA7=0.43346  EMA25=0.43121  EMA50=0.43172
+EMA25 gap: -0.118%   RSI: 56.7
+Vol: 1.7×avg   Slope: +0.163%
+Filters: 9/9 ✓
+Closed: 2026-07-26 06:00
+[7/26/2026 9:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SYNUSDT  [15m]  [FRESH CROSS]
+Price: 0.1614
+EMA7=0.16594  EMA25=0.16895  EMA50=0.16897
+EMA25 gap: -0.011%   RSI: 29.7
+Vol: 3.0×avg   Slope: -0.502%
+Filters: 9/9 ✓
+Closed: 2026-07-26 06:00
+[7/26/2026 9:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  VELVETUSDT  [15m]  [PRE-TOUCH]
+Price: 0.4492
+EMA7=0.45986  EMA25=0.46902  EMA50=0.46781
+EMA25 gap: +0.257%   RSI: 31.2
+Vol: 2.9×avg   Slope: -0.436%
+Filters: 9/9 ✓
+Closed: 2026-07-26 06:00
+[7/26/2026 9:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  VELVETUSDT  [15m]  [FRESH CROSS]
+Price: 0.4478
+EMA7=0.45504  EMA25=0.46605  EMA50=0.46636
+EMA25 gap: -0.068%   RSI: 31.0
+Vol: 1.9×avg   Slope: -0.648%
+Filters: 9/9 ✓
+Closed: 2026-07-26 06:30
+[7/26/2026 9:55 AM] Cross_pattern_boy: 🟢 ▲ UP  1000FLOKIUSDT  [4h]  [PRE-TOUCH]
+Price: 0.02282
+EMA7=0.021911  EMA25=0.021482  EMA50=0.021509
+EMA25 gap: -0.124%   RSI: 68.2
+Vol: 3.1×avg   Slope: +0.504%
+Filters: 9/9 ✓
+Closed: 2026-07-26 00:00
+[7/26/2026 11:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SLXUSDT  [1h]  [FRESH CROSS]
+Price: 0.11018
+EMA7=0.11275  EMA25=0.11626  EMA50=0.11627
+EMA25 gap: -0.010%   RSI: 30.1
+Vol: 1.6×avg   Slope: -0.846%
+Filters: 9/9 ✓
+Closed: 2026-07-26 07:00
+[7/26/2026 11:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  INJUSDT  [4h]  [PRE-TOUCH]
+Price: 4.913
+EMA7=5.0722  EMA25=5.1569  EMA50=5.1465
+EMA25 gap: +0.203%   RSI: 30.3
+Vol: 3.7×avg   Slope: -0.396%
+Filters: 9/9 ✓
+Closed: 2026-07-26 04:00
+[7/26/2026 12:15 PM] Cross_pattern_boy: 🟢 ▲ UP  B2USDT  [15m]  [PRE-TOUCH]
+Price: 0.4382
+EMA7=0.43291  EMA25=0.42996  EMA50=0.43045
+EMA25 gap: -0.114%   RSI: 60.1
+Vol: 1.4×avg   Slope: +0.169%
+Filters: 9/9 ✓
+Closed: 2026-07-26 09:00
+[7/26/2026 12:45 PM] Cross_pattern_boy: 🟢 ▲ UP  B2USDT  [15m]  [PRE-TOUCH]
+Price: 0.4308
+EMA7=0.43385  EMA25=0.43079  EMA50=0.43085
+EMA25 gap: -0.015%   RSI: 50.1
+Vol: 1.3×avg   Slope: +0.297%
+Filters: 9/9 ✓
+Closed: 2026-07-26 09:30
+[7/26/2026 3:55 PM] Cross_pattern_boy: 🟢 ▲ UP  PNUTUSDT  [4h]  [FRESH CROSS]
+Price: 0.04345
+EMA7=0.042749  EMA25=0.041586  EMA50=0.04155
+EMA25 gap: +0.087%   RSI: 63.3
+Vol: 3.0×avg   Slope: +0.926%
+Filters: 9/9 ✓
+Closed: 2026-07-26 08:00
+[7/26/2026 5:01 PM] Cross_pattern_boy: 🟢 ▲ UP  MUUSDT  [1h]  [PRE-TOUCH]
+Price: 944.05
+EMA7=941.73  EMA25=936.53  EMA50=938.17
+EMA25 gap: -0.175%   RSI: 71.0
+Vol: 1.6×avg   Slope: +0.105%
+Filters: 9/9 ✓
+Closed: 2026-07-26 13:00
+[7/26/2026 5:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  LIGHTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1446
+EMA7=0.15431  EMA25=0.15625  EMA50=0.15596
+EMA25 gap: +0.188%   RSI: 30.0
+Vol: 4.7×avg   Slope: -0.080%
+Filters: 9/9 ✓
+Closed: 2026-07-26 14:30
+[7/26/2026 7:01 PM] Cross_pattern_boy: 🟢 ▲ UP  MUUSDT  [1h]  [PRE-TOUCH]
+Price: 943.05
+EMA7=942.55  EMA25=937.58  EMA50=938.6
+EMA25 gap: -0.108%   RSI: 66.5
+Vol: 1.2×avg   Slope: +0.135%
+Filters: 9/9 ✓
+Closed: 2026-07-26 15:00
+[7/26/2026 8:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [FRESH CROSS]
+Price: 0.08479
+EMA7=0.08635  EMA25=0.088439  EMA50=0.08848
+EMA25 gap: -0.047%   RSI: 36.6
+Vol: 1.1×avg   Slope: -0.676%
+Filters: 9/9 ✓
+Closed: 2026-07-26 17:30
+[7/26/2026 9:01 PM] Cross_pattern_boy: 🟢 ▲ UP  PUMPUSDT  [1h]  [PRE-TOUCH]
+Price: 0.001849
+EMA7=0.0018383  EMA25=0.0018165  EMA50=0.001819
+EMA25 gap: -0.137%   RSI: 69.5
+Vol: 1.2×avg   Slope: +0.325%
+Filters: 9/9 ✓
+Closed: 2026-07-26 17:00
+[7/26/2026 11:01 PM] Cross_pattern_boy: 🟢 ▲ UP  MUUSDT  [1h]  [PRE-TOUCH]
+Price: 938.95
+EMA7=941.89  EMA25=938.77  EMA50=939.1
+EMA25 gap: -0.035%   RSI: 51.1
+Vol: 1.1×avg   Slope: +0.073%
+Filters: 9/9 ✓
+Closed: 2026-07-26 19:00
+[7/27/2026 3:56 AM] Cross_pattern_boy: 🟢 ▲ UP  4USDT  [4h]  [FRESH CROSS]
+Price: 0.009383
+EMA7=0.0088809  EMA25=0.0085252  EMA50=0.0085189
+EMA25 gap: +0.073%   RSI: 69.9
+Vol: 13.8×avg   Slope: +1.066%
+Filters: 9/9 ✓
+Closed: 2026-07-26 20:00
+[7/27/2026 4:01 AM] Cross_pattern_boy: 🟢 ▲ UP  MUUUSDT  [1h]  [PRE-TOUCH]
+Price: 32.8
+EMA7=32.806  EMA25=32.53  EMA50=32.536
+EMA25 gap: -0.019%   RSI: 56.6
+Vol: 10.9×avg   Slope: +0.185%
+Filters: 9/9 ✓
+Closed: 2026-07-27 00:00
+[7/27/2026 5:02 AM] Cross_pattern_boy: 🟢 ▲ UP  LDOUSDT  [1h]  [PRE-TOUCH]
+Price: 0.39
+EMA7=0.38163  EMA25=0.37788  EMA50=0.37837
+EMA25 gap: -0.129%   RSI: 70.6
+Vol: 2.2×avg   Slope: +0.206%
+Filters: 9/9 ✓
+Closed: 2026-07-27 01:00
+[7/27/2026 5:02 AM] Cross_pattern_boy: 🟢 ▲ UP  MUUUSDT  [1h]  [FRESH CROSS]
+Price: 32.74
+EMA7=32.79  EMA25=32.546  EMA50=32.544
+EMA25 gap: +0.006%   RSI: 55.1
+Vol: 3.4×avg   Slope: +0.225%
+Filters: 9/9 ✓
+Closed: 2026-07-27 01:00
+[7/27/2026 6:15 AM] Cross_pattern_boy: 🟢 ▲ UP  LIGHTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.151
+EMA7=0.15031  EMA25=0.14848  EMA50=0.14873
+EMA25 gap: -0.166%   RSI: 62.8
+Vol: 3.1×avg   Slope: +0.283%
+Filters: 9/9 ✓
+Closed: 2026-07-27 03:00
+[7/27/2026 6:46 AM] Cross_pattern_boy: 🟢 ▲ UP  LIGHTUSDT  [15m]  [FRESH CROSS]
+Price: 0.1529
+EMA7=0.15107  EMA25=0.14899  EMA50=0.14897
+EMA25 gap: +0.013%   RSI: 68.8
+Vol: 2.1×avg   Slope: +0.423%
+Filters: 9/9 ✓
+Closed: 2026-07-27 03:30
+[7/27/2026 6:46 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CAPUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02108
+EMA7=0.02151  EMA25=0.021972  EMA50=0.021953
+EMA25 gap: +0.088%   RSI: 28.7
+Vol: 1.6×avg   Slope: -0.551%
+Filters: 9/9 ✓
+Closed: 2026-07-27 03:30
+[7/27/2026 9:56 AM] Cross_pattern_boy: 🟢 ▲ UP  JTOUSDT  [1h]  [PRE-TOUCH]
+Price: 0.6116
+EMA7=0.6006  EMA25=0.5925  EMA50=0.59362
+EMA25 gap: -0.189%   RSI: 68.0
+Vol: 1.2×avg   Slope: +0.367%
+Filters: 9/9 ✓
+Closed: 2026-07-27 05:00
+[7/27/2026 10:01 AM] Cross_pattern_boy: 🟢 ▲ UP  USUSDT  [1h]  [FRESH CROSS]
+Price: 0.048432
+EMA7=0.04663  EMA25=0.045639  EMA50=0.045637
+EMA25 gap: +0.005%   RSI: 68.0
+Vol: 11.3×avg   Slope: +0.655%
+Filters: 9/9 ✓
+Closed: 2026-07-27 06:00
+[7/27/2026 10:02 AM] Cross_pattern_boy: 🟢 ▲ UP  JTOUSDT  [1h]  [PRE-TOUCH]
+Price: 0.617
+EMA7=0.6047  EMA25=0.59438  EMA50=0.59454
+EMA25 gap: -0.026%   RSI: 70.9
+Vol: 1.9×avg   Slope: +0.428%
+Filters: 9/9 ✓
+Closed: 2026-07-27 06:00
+[7/27/2026 5:15 PM] Cross_pattern_boy: 🟢 ▲ UP  LAUSDT  [15m]  [FRESH CROSS]
+Price: 0.07463
+EMA7=0.074299  EMA25=0.073552  EMA50=0.073543
+EMA25 gap: +0.012%   RSI: 59.8
+Vol: 3.1×avg   Slope: +0.346%
+Filters: 9/9 ✓
+Closed: 2026-07-27 14:00
+[7/27/2026 6:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  LITUSDT  [15m]  [PRE-TOUCH]
+Price: 2.1506
+EMA7=2.1905  EMA25=2.2258  EMA50=2.2231
+EMA25 gap: +0.120%   RSI: 28.5
+Vol: 4.4×avg   Slope: -0.460%
+Filters: 9/9 ✓
+Closed: 2026-07-27 15:30
+[7/27/2026 6:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  JTOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.5982
+EMA7=0.601  EMA25=0.6102  EMA50=0.61011
+EMA25 gap: +0.015%   RSI: 29.5
+Vol: 2.0×avg   Slope: -0.464%
+Filters: 9/9 ✓
+Closed: 2026-07-27 15:30
+[7/27/2026 9:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  1000BONKUSDT  [1h]  [PRE-TOUCH]
+Price: 0.002995
+EMA7=0.0030345  EMA25=0.0030805  EMA50=0.0030741
+EMA25 gap: +0.208%   RSI: 31.6
+Vol: 1.4×avg   Slope: -0.352%
+Filters: 9/9 ✓
+Closed: 2026-07-27 17:00
+[7/27/2026 9:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  WIFUSDT  [1h]  [PRE-TOUCH]
+Price: 0.1507
+EMA7=0.15213  EMA25=0.15356  EMA50=0.15327
+EMA25 gap: +0.188%   RSI: 33.3
+Vol: 1.2×avg   Slope: -0.186%
+Filters: 9/9 ✓
+Closed: 2026-07-27 17:00
+[7/27/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  PENGUUSDT  [1h]  [PRE-TOUCH]
+Price: 0.00612
+EMA7=0.0061576  EMA25=0.0062728  EMA50=0.0062701
+EMA25 gap: +0.043%   RSI: 32.9
+Vol: 1.2×avg   Slope: -0.679%
+Filters: 9/9 ✓
+Closed: 2026-07-27 19:00
+[7/27/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  1000BONKUSDT  [1h]  [FRESH CROSS]
+Price: 0.002998
+EMA7=0.0030182  EMA25=0.0030682  EMA50=0.0030682
+EMA25 gap: -0.001%   RSI: 32.5
+Vol: 1.1×avg   Slope: -0.564%
+Filters: 9/9 ✓
+Closed: 2026-07-27 19:00
+[7/28/2026 12:46 AM] Cross_pattern_boy: 🟢 ▲ UP  EPICUSDT  [15m]  [FRESH CROSS]
+Price: 0.7069
+EMA7=0.69651  EMA25=0.69032  EMA50=0.69007
+EMA25 gap: +0.037%   RSI: 68.8
+Vol: 2.1×avg   Slope: +0.232%
+Filters: 9/9 ✓
+Closed: 2026-07-27 21:30
+[7/28/2026 1:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DOGEUSDT  [1h]  [PRE-TOUCH]
+Price: 0.07187
+EMA7=0.072014  EMA25=0.072356  EMA50=0.07225
+EMA25 gap: +0.147%   RSI: 40.7
+Vol: 1.0×avg   Slope: -0.069%
+Filters: 9/9 ✓
+Closed: 2026-07-27 21:00
+[7/28/2026 2:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  BROCCOLIF3BUSDT  [15m]  [PRE-TOUCH]
+Price: 0.005526
+EMA7=0.0060541  EMA25=0.0067708  EMA50=0.0067585
+EMA25 gap: +0.182%   RSI: 30.4
+Vol: 1.2×avg   Slope: -2.616%
+Filters: 9/9 ✓
+Closed: 2026-07-27 23:30
+[7/28/2026 5:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ESPUSDT  [1h]  [PRE-TOUCH]
+Price: 0.07719
+EMA7=0.08156  EMA25=0.087608  EMA50=0.087568
+EMA25 gap: +0.046%   RSI: 29.4
+Vol: 1.3×avg   Slope: -1.716%
+Filters: 9/9 ✓
+Closed: 2026-07-28 01:00
+[7/28/2026 7:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  1000PEPEUSDT  [1h]  [FRESH CROSS]
+Price: 0.0028042
+EMA7=0.0028301  EMA25=0.0028964  EMA50=0.0028974
+EMA25 gap: -0.033%   RSI: 30.8
+Vol: 1.1×avg   Slope: -0.703%
+Filters: 9/9 ✓
+Closed: 2026-07-28 03:00
+[7/28/2026 11:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CBRSUSDT  [4h]  [FRESH CROSS]
+Price: 184.18
+EMA7=189.68  EMA25=196.47  EMA50=196.62
+EMA25 gap: -0.075%   RSI: 34.8
+Vol: 0.9×avg   Slope: -1.221%
+Filters: 9/9 ✓
+Closed: 2026-07-28 04:00
+[7/28/2026 11:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33479
+EMA7=0.33522  EMA25=0.34023  EMA50=0.33959
+EMA25 gap: +0.187%   RSI: 39.4
+Vol: 1.9×avg   Slope: -0.447%
+Filters: 9/9 ✓
+Closed: 2026-07-28 08:00
+[7/28/2026 11:45 AM] Cross_pattern_boy: 🟢 ▲ UP  BTWUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08409
+EMA7=0.082428  EMA25=0.080022  EMA50=0.080038
+EMA25 gap: -0.019%   RSI: 65.8
+Vol: 1.2×avg   Slope: +0.605%
+Filters: 9/9 ✓
+Closed: 2026-07-28 08:30
+[7/28/2026 11:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33842
+EMA7=0.33596  EMA25=0.33971  EMA50=0.33937
+EMA25 gap: +0.100%   RSI: 47.2
+Vol: 2.2×avg   Slope: -0.302%
+Filters: 9/9 ✓
+Closed: 2026-07-28 08:30
+[7/28/2026 2:15 PM] Cross_pattern_boy: 🟢 ▲ UP  UNIUSDT  [15m]  [PRE-TOUCH]
+Price: 3.798
+EMA7=3.777  EMA25=3.7442  EMA50=3.7463
+EMA25 gap: -0.058%   RSI: 69.1
+Vol: 2.0×avg   Slope: +0.234%
+Filters: 9/9 ✓
+Closed: 2026-07-28 11:00
+[7/28/2026 2:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33907
+EMA7=0.33918  EMA25=0.34021  EMA50=0.33991
+EMA25 gap: +0.089%   RSI: 47.5
+Vol: 1.4×avg   Slope: -0.140%
+Filters: 9/9 ✓
+Closed: 2026-07-28 11:30
+[7/28/2026 3:15 PM] Cross_pattern_boy: 🟢 ▲ UP  BANKUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33995
+EMA7=0.33536  EMA25=0.32196  EMA50=0.32259
+EMA25 gap: -0.194%   RSI: 58.8
+Vol: 2.4×avg   Slope: +1.431%
+Filters: 9/9 ✓
+Closed: 2026-07-28 12:00
+[7/28/2026 3:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33874
+EMA7=0.33898  EMA25=0.33999  EMA50=0.33982
+EMA25 gap: +0.051%   RSI: 46.8
+Vol: 1.8×avg   Slope: -0.093%
+Filters: 9/9 ✓
+Closed: 2026-07-28 12:00
+[7/28/2026 3:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.33847
+EMA7=0.33874  EMA25=0.33976  EMA50=0.33971
+EMA25 gap: +0.014%   RSI: 46.3
+Vol: 1.6×avg   Slope: -0.069%
+Filters: 9/9 ✓
+Closed: 2026-07-28 12:30
+[7/28/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ZROUSDT  [1h]  [FRESH CROSS]
+Price: 0.8514
+EMA7=0.8644  EMA25=0.8808  EMA50=0.88082
+EMA25 gap: -0.002%   RSI: 31.9
+Vol: 2.7×avg   Slope: -0.399%
+Filters: 9/9 ✓
+Closed: 2026-07-28 13:00
+[7/28/2026 5:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ESPORTSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02682
+EMA7=0.027031  EMA25=0.027275  EMA50=0.027212
+EMA25 gap: +0.230%   RSI: 41.8
+Vol: 1.3×avg   Slope: -0.279%
+Filters: 9/9 ✓
+Closed: 2026-07-28 14:00
+[7/28/2026 9:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 3.053
+EMA7=3.0816  EMA25=3.1563  EMA50=3.1471
+EMA25 gap: +0.292%   RSI: 36.4
+Vol: 1.0×avg   Slope: -0.632%
+Filters: 9/9 ✓
+Closed: 2026-07-28 18:30
+[7/28/2026 10:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 3.088
+EMA7=3.0779  EMA25=3.1437  EMA50=3.1413
+EMA25 gap: +0.078%   RSI: 42.0
+Vol: 1.7×avg   Slope: -0.548%
+Filters: 9/9 ✓
+Closed: 2026-07-28 19:00
+[7/29/2026 1:45 AM] Cross_pattern_boy: 🟢 ▲ UP  KAITOUSDT  [15m]  [PRE-TOUCH]
+Price: 1.1864
+EMA7=1.1813  EMA25=1.1574  EMA50=1.1591
+EMA25 gap: -0.144%   RSI: 66.0
+Vol: 1.1×avg   Slope: +0.545%
+Filters: 9/9 ✓
+Closed: 2026-07-28 22:30
+[7/29/2026 3:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ENAUSDT  [4h]  [PRE-TOUCH]
+Price: 0.08341
+EMA7=0.084817  EMA25=0.086101  EMA50=0.085899
+EMA25 gap: +0.235%   RSI: 40.8
+Vol: 1.2×avg   Slope: -0.384%
+Filters: 9/9 ✓
+Closed: 2026-07-28 20:00
+[7/29/2026 5:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  XPLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08202
+EMA7=0.083041  EMA25=0.083466  EMA50=0.083219
+EMA25 gap: +0.297%   RSI: 34.9
+Vol: 2.4×avg   Slope: -0.066%
+Filters: 9/9 ✓
+Closed: 2026-07-29 02:00
+[7/29/2026 5:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  XPLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08252
+EMA7=0.082721  EMA25=0.083292  EMA50=0.083147
+EMA25 gap: +0.174%   RSI: 41.5
+Vol: 1.5×avg   Slope: -0.174%
+Filters: 9/9 ✓
+Closed: 2026-07-29 02:30
+[7/29/2026 6:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  XPLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08205
+EMA7=0.082502  EMA25=0.083136  EMA50=0.083078
+EMA25 gap: +0.070%   RSI: 37.4
+Vol: 1.4×avg   Slope: -0.229%
+Filters: 9/9 ✓
+Closed: 2026-07-29 03:00
+[7/29/2026 6:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ONDOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.3972
+EMA7=0.3997  EMA25=0.40199  EMA50=0.40185
+EMA25 gap: +0.035%   RSI: 35.6
+Vol: 1.8×avg   Slope: -0.090%
+Filters: 9/9 ✓
+Closed: 2026-07-29 03:30
+[7/29/2026 6:46 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ACHUSDT  [15m]  [PRE-TOUCH]
+Price: 0.004271
+EMA7=0.0043385  EMA25=0.0043794  EMA50=0.0043681
+EMA25 gap: +0.260%   RSI: 34.1
+Vol: 2.8×avg   Slope: -0.192%
+Filters: 9/9 ✓
+Closed: 2026-07-29 03:30
+[7/29/2026 7:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CBRSUSDT  [15m]  [PRE-TOUCH]
+Price: 184.09
+EMA7=186.78  EMA25=188.65  EMA50=188.39
+EMA25 gap: +0.138%   RSI: 31.0
+Vol: 2.1×avg   Slope: -0.222%
+Filters: 9/9 ✓
+Closed: 2026-07-29 04:00
+[7/29/2026 7:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ACHUSDT  [15m]  [PRE-TOUCH]
+Price: 0.004253
+EMA7=0.0043024  EMA25=0.0043612  EMA50=0.0043595
+EMA25 gap: +0.040%   RSI: 32.3
+Vol: 2.2×avg   Slope: -0.332%
+Filters: 9/9 ✓
+Closed: 2026-07-29 04:00
+[7/29/2026 8:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  CBRSUSDT  [15m]  [FRESH CROSS]
+Price: 187.39
+EMA7=185.63  EMA25=187.59  EMA50=187.85
+EMA25 gap: -0.137%   RSI: 48.9
+Vol: 2.1×avg   Slope: -0.380%
+Filters: 9/9 ✓
+Closed: 2026-07-29 05:00
+[7/29/2026 10:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [FRESH CROSS]
+Price: 0.08119
+EMA7=0.083729  EMA25=0.084753  EMA50=0.084761
+EMA25 gap: -0.009%   RSI: 40.3
+Vol: 1.6×avg   Slope: -0.326%
+Filters: 9/9 ✓
+Closed: 2026-07-29 07:30
+[7/29/2026 11:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ENAUSDT  [4h]  [FRESH CROSS]
+Price: 0.08136
+EMA7=0.083726  EMA25=0.085559  EMA50=0.085635
+EMA25 gap: -0.088%   RSI: 35.8
+Vol: 2.1×avg   Slope: -0.427%
+Filters: 9/9 ✓
+Closed: 2026-07-29 04:00
+[7/29/2026 11:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  LTCUSDT  [4h]  [FRESH CROSS]
+Price: 45.22
+EMA7=46.084  EMA25=46.493  EMA50=46.496
+EMA25 gap: -0.006%   RSI: 31.0
+Vol: 2.7×avg   Slope: -0.183%
+Filters: 9/9 ✓
+Closed: 2026-07-29 04:00
+[7/29/2026 3:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BEUSDT  [15m]  [PRE-TOUCH]
+Price: 182.41
+EMA7=182.3  EMA25=183.83  EMA50=183.6
+EMA25 gap: +0.124%   RSI: 44.2
+Vol: 0.9×avg   Slope: -0.148%
+Filters: 9/9 ✓
+Closed: 2026-07-29 12:30
+[7/29/2026 4:15 PM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0041959
+EMA7=0.0040484  EMA25=0.0038336  EMA50=0.0038357
+EMA25 gap: -0.054%   RSI: 66.8
+Vol: 1.1×avg   Slope: +1.714%
+Filters: 9/9 ✓
+Closed: 2026-07-29 13:00
+[7/29/2026 4:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  EULUSDT  [15m]  [PRE-TOUCH]
+Price: 1.6667
+EMA7=1.6791  EMA25=1.7167  EMA50=1.7133
+EMA25 gap: +0.195%   RSI: 40.4
+Vol: 0.9×avg   Slope: -0.492%
+Filters: 9/9 ✓
+Closed: 2026-07-29 13:30
+[7/29/2026 4:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BEUSDT  [15m]  [FRESH CROSS]
+Price: 176.46
+EMA7=181.63  EMA25=183.29  EMA50=183.36
+EMA25 gap: -0.037%   RSI: 31.9
+Vol: 12.7×avg   Slope: -0.159%
+Filters: 9/9 ✓
+Closed: 2026-07-29 13:30
+[7/29/2026 5:01 PM] Cross_pattern_boy: 🟢 ▲ UP  XMRUSDT  [1h]  [PRE-TOUCH]
+Price: 351.15
+EMA7=349.04  EMA25=345.83  EMA50=346.34
+EMA25 gap: -0.146%   RSI: 70.3
+Vol: 3.3×avg   Slope: +0.202%
+Filters: 9/9 ✓
+Closed: 2026-07-29 13:00
+[7/29/2026 5:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  EULUSDT  [15m]  [FRESH CROSS]
+Price: 1.6474
+EMA7=1.6691  EMA25=1.7079  EMA50=1.709
+EMA25 gap: -0.068%   RSI: 37.6
+Vol: 0.9×avg   Slope: -0.567%
+Filters: 9/9 ✓
+Closed: 2026-07-29 14:00
+[7/29/2026 6:16 PM] Cross_pattern_boy: 🟢 ▲ UP  CAPUSDT  [15m]  [PRE-TOUCH]
+Price: 0.026
+EMA7=0.025367  EMA25=0.024942  EMA50=0.024962
+EMA25 gap: -0.081%   RSI: 63.6
+Vol: 3.5×avg   Slope: +0.246%
+Filters: 9/9 ✓
+Closed: 2026-07-29 15:00
+[7/29/2026 6:45 PM] Cross_pattern_boy: 🟢 ▲ UP  BULLAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.016265
+EMA7=0.016503  EMA25=0.016083  EMA50=0.016091
+EMA25 gap: -0.053%   RSI: 52.4
+Vol: 3.8×avg   Slope: +0.652%
+Filters: 9/9 ✓
+Closed: 2026-07-29 15:30
+[7/29/2026 7:02 PM] Cross_pattern_boy: 🟢 ▲ UP  XMRUSDT  [1h]  [PRE-TOUCH]
+Price: 350.58
+EMA7=349.86  EMA25=346.59  EMA50=346.69
+EMA25 gap: -0.030%   RSI: 66.6
+Vol: 2.4×avg   Slope: +0.220%
+Filters: 9/9 ✓
+Closed: 2026-07-29 15:00
+[7/29/2026 7:16 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ZAMAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.06088
+EMA7=0.062223  EMA25=0.063158  EMA50=0.063101
+EMA25 gap: +0.091%   RSI: 33.4
+Vol: 3.9×avg   Slope: -0.374%
+Filters: 9/9 ✓
+Closed: 2026-07-29 16:00
+[7/30/2026 4:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [FRESH CROSS]
+Price: 0.0854
+EMA7=0.088605  EMA25=0.091464  EMA50=0.091519
+EMA25 gap: -0.061%   RSI: 34.2
+Vol: 2.0×avg   Slope: -0.843%
+Filters: 9/9 ✓
+Closed: 2026-07-30 01:30
+[7/30/2026 4:45 AM] Cross_pattern_boy: 🟢 ▲ UP  ZILUSDT  [15m]  [PRE-TOUCH]
+Price: 0.002598
+EMA7=0.0025688  EMA25=0.0025516  EMA50=0.0025583
+EMA25 gap: -0.261%   RSI: 68.2
+Vol: 1.5×avg   Slope: +0.077%
+Filters: 9/9 ✓
+Closed: 2026-07-30 01:30
+[7/30/2026 5:15 AM] Cross_pattern_boy: 🟢 ▲ UP  ZILUSDT  [15m]  [PRE-TOUCH]
+Price: 0.00258
+EMA7=0.0025756  EMA25=0.0025565  EMA50=0.0025603
+EMA25 gap: -0.149%   RSI: 59.5
+Vol: 2.6×avg   Slope: +0.199%
+Filters: 9/9 ✓
+Closed: 2026-07-30 02:00
+[7/30/2026 5:45 AM] Cross_pattern_boy: 🟢 ▲ UP  ZILUSDT  [15m]  [PRE-TOUCH]
+Price: 0.002593
+EMA7=0.0025798  EMA25=0.0025606  EMA50=0.0025621
+EMA25 gap: -0.060%   RSI: 62.7
+Vol: 0.9×avg   Slope: +0.215%
+Filters: 9/9 ✓
+Closed: 2026-07-30 02:30
+[7/30/2026 6:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ONUSDT  [15m]  [FRESH CROSS]
+Price: 0.27234
+EMA7=0.28902  EMA25=0.30212  EMA50=0.30274
+EMA25 gap: -0.205%   RSI: 30.2
+Vol: 2.2×avg   Slope: -1.219%
+Filters: 9/9 ✓
+Closed: 2026-07-30 03:30
+[7/30/2026 8:15 AM] Cross_pattern_boy: 🟢 ▲ UP  UBUSDT  [15m]  [FRESH CROSS]
+Price: 0.13769
+EMA7=0.13664  EMA25=0.1347  EMA50=0.13466
+EMA25 gap: +0.030%   RSI: 64.5
+Vol: 2.7×avg   Slope: +0.363%
+Filters: 9/9 ✓
+Closed: 2026-07-30 05:00
+[7/30/2026 11:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  LABUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1443
+EMA7=0.14767  EMA25=0.14947  EMA50=0.14935
+EMA25 gap: +0.083%   RSI: 28.2
+Vol: 3.2×avg   Slope: -0.297%
+Filters: 9/9 ✓
+Closed: 2026-07-30 08:00
+[7/30/2026 11:45 AM] Cross_pattern_boy: 🟢 ▲ UP  AAVEUSDT  [15m]  [PRE-TOUCH]
+Price: 97.81
+EMA7=96.833  EMA25=96.304  EMA50=96.445
+EMA25 gap: -0.146%   RSI: 70.7
+Vol: 3.9×avg   Slope: +0.147%
+Filters: 9/9 ✓
+Closed: 2026-07-30 08:30
+[7/30/2026 12:15 PM] Cross_pattern_boy: 🟢 ▲ UP  AAVEUSDT  [15m]  [PRE-TOUCH]
+Price: 97.94
+EMA7=97.268  EMA25=96.528  EMA50=96.55
+EMA25 gap: -0.023%   RSI: 70.5
+Vol: 3.0×avg   Slope: +0.216%
+Filters: 9/9 ✓
+Closed: 2026-07-30 09:00
+[7/30/2026 2:30 PM] Cross_pattern_boy: 🟢 ▲ UP  RIFUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0931
+EMA7=0.090158  EMA25=0.088693  EMA50=0.088864
+EMA25 gap: -0.193%   RSI: 64.1
+Vol: 2.0×avg   Slope: +0.411%
+Filters: 9/9 ✓
+Closed: 2026-07-30 11:15
+[7/30/2026 2:45 PM] Cross_pattern_boy: 🟢 ▲ UP  RIFUSDT  [15m]  [FRESH CROSS]
+Price: 0.09375
+EMA7=0.091056  EMA25=0.089082  EMA50=0.089056
+EMA25 gap: +0.029%   RSI: 65.5
+Vol: 1.6×avg   Slope: +0.544%
+Filters: 9/9 ✓
+Closed: 2026-07-30 11:30
+[7/30/2026 7:01 PM] Cross_pattern_boy: 🟢 ▲ UP  SAMSUNGUSDT  [1h]  [PRE-TOUCH]
+Price: 164.3
+EMA7=157.48  EMA25=151.68  EMA50=152.07
+EMA25 gap: -0.257%   RSI: 69.6
+Vol: 1.3×avg   Slope: +1.078%
+Filters: 9/9 ✓
+Closed: 2026-07-30 15:00
+[7/30/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SOXSUSDT  [1h]  [PRE-TOUCH]
+Price: 54.51
+EMA7=58.487  EMA25=64.778  EMA50=64.712
+EMA25 gap: +0.102%   RSI: 28.2
+Vol: 1.3×avg   Slope: -3.174%
+Filters: 9/9 ✓
+Closed: 2026-07-30 17:00
+[7/30/2026 9:01 PM] Cross_pattern_boy: 🟢 ▲ UP  NBISUSDT  [1h]  [FRESH CROSS]
+Price: 188.03
+EMA7=182.28  EMA25=167.72  EMA50=167.44
+EMA25 gap: +0.165%   RSI: 70.4
+Vol: 1.5×avg   Slope: +3.198%
+Filters: 9/9 ✓
+Closed: 2026-07-30 17:00
+[7/30/2026 9:01 PM] Cross_pattern_boy: 🟢 ▲ UP  PUMPUSDT  [1h]  [PRE-TOUCH]
+Price: 0.001969
+EMA7=0.0019509  EMA25=0.0019186  EMA50=0.0019234
+EMA25 gap: -0.249%   RSI: 64.6
+Vol: 3.5×avg   Slope: +0.451%
+Filters: 9/9 ✓
+Closed: 2026-07-30 17:00
+[7/30/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SPCXUSDT  [1h]  [PRE-TOUCH]
+Price: 112.41
+EMA7=113.61  EMA25=114.06  EMA50=113.98
+EMA25 gap: +0.066%   RSI: 41.7
+Vol: 1.2×avg   Slope: -0.143%
+Filters: 9/9 ✓
+Closed: 2026-07-30 19:00
+[7/31/2026 8:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  BTWUSDT  [15m]  [PRE-TOUCH]
+Price: 0.08309
+EMA7=0.083523  EMA25=0.083988  EMA50=0.083826
+EMA25 gap: +0.193%   RSI: 39.5
+Vol: 2.5×avg   Slope: -0.100%
+Filters: 9/9 ✓
+Closed: 2026-07-31 05:30
+[7/31/2026 11:45 AM] Cross_pattern_boy: 🟢 ▲ UP  COTIUSDT  [15m]  [FRESH CROSS]
+Price: 0.014259
+EMA7=0.014199  EMA25=0.013857  EMA50=0.013851
+EMA25 gap: +0.039%   RSI: 57.1
+Vol: 1.2×avg   Slope: +0.535%
+Filters: 9/9 ✓
+Closed: 2026-07-31 08:30
+[7/31/2026 3:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [1h]  [PRE-TOUCH]
+Price: 0.08567
+EMA7=0.087376  EMA25=0.089265  EMA50=0.089252
+EMA25 gap: +0.015%   RSI: 39.3
+Vol: 2.0×avg   Slope: -0.550%
+Filters: 9/9 ✓
+Closed: 2026-07-31 11:00
+[7/31/2026 4:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  MMTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.2382
+EMA7=0.25861  EMA25=0.28346  EMA50=0.28265
+EMA25 gap: +0.289%   RSI: 35.4
+Vol: 1.3×avg   Slope: -2.815%
+Filters: 9/9 ✓
+Closed: 2026-07-31 13:00
+[7/31/2026 9:15 PM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0042404
+EMA7=0.0041437  EMA25=0.0040252  EMA50=0.0040355
+EMA25 gap: -0.256%   RSI: 68.0
+Vol: 3.6×avg   Slope: +0.754%
+Filters: 9/9 ✓
+Closed: 2026-07-31 18:00
+[7/31/2026 10:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ERAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.06837
+EMA7=0.069227  EMA25=0.070057  EMA50=0.069884
+EMA25 gap: +0.248%   RSI: 34.4
+Vol: 1.1×avg   Slope: -0.280%
+Filters: 9/9 ✓
+Closed: 2026-07-31 19:30
+[7/31/2026 11:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ERAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.06778
+EMA7=0.068703  EMA25=0.069761  EMA50=0.069744
+EMA25 gap: +0.025%   RSI: 30.8
+Vol: 2.2×avg   Slope: -0.400%
+Filters: 9/9 ✓
+Closed: 2026-07-31 20:00
+[7/31/2026 11:15 PM] Cross_pattern_boy: 🟢 ▲ UP  RIFUSDT  [15m]  [FRESH CROSS]
+Price: 0.08876
+EMA7=0.087776  EMA25=0.086543  EMA50=0.086539
+EMA25 gap: +0.005%   RSI: 62.8
+Vol: 1.9×avg   Slope: +0.262%
+Filters: 9/9 ✓
+Closed: 2026-07-31 20:00
+[8/1/2026 7:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0041586
+EMA7=0.0041799  EMA25=0.0042403  EMA50=0.0042279
+EMA25 gap: +0.293%   RSI: 39.8
+Vol: 1.0×avg   Slope: -0.307%
+Filters: 9/9 ✓
+Closed: 2026-08-01 04:00
+[8/1/2026 7:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0040683
+EMA7=0.0041495  EMA25=0.0042218  EMA50=0.0042193
+EMA25 gap: +0.060%   RSI: 32.7
+Vol: 1.3×avg   Slope: -0.392%
+Filters: 9/9 ✓
+Closed: 2026-08-01 04:30
+[8/1/2026 7:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 2.495
+EMA7=2.5052  EMA25=2.534  EMA50=2.5287
+EMA25 gap: +0.206%   RSI: 39.6
+Vol: 1.5×avg   Slope: -0.300%
+Filters: 9/9 ✓
+Closed: 2026-08-01 04:30
+[8/1/2026 8:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [PRE-TOUCH]
+Price: 2.493
+EMA7=2.4997  EMA25=2.5278  EMA50=2.526
+EMA25 gap: +0.074%   RSI: 39.4
+Vol: 1.2×avg   Slope: -0.308%
+Filters: 9/9 ✓
+Closed: 2026-08-01 05:00
+[8/1/2026 9:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ONUSDT  [15m]  [PRE-TOUCH]
+Price: 0.24768
+EMA7=0.2517  EMA25=0.25521  EMA50=0.25507
+EMA25 gap: +0.052%   RSI: 38.5
+Vol: 2.5×avg   Slope: -0.364%
+Filters: 9/9 ✓
+Closed: 2026-08-01 06:00
+[8/1/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SAMSUNGUSDT  [1h]  [PRE-TOUCH]
+Price: 163.58
+EMA7=163.08  EMA25=164.63  EMA50=164.43
+EMA25 gap: +0.120%   RSI: 44.9
+Vol: 1.2×avg   Slope: -0.174%
+Filters: 9/9 ✓
+Closed: 2026-08-01 13:00
+[8/1/2026 5:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ZAMAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.05342
+EMA7=0.054048  EMA25=0.054718  EMA50=0.054644
+EMA25 gap: +0.135%   RSI: 28.1
+Vol: 1.1×avg   Slope: -0.315%
+Filters: 9/9 ✓
+Closed: 2026-08-01 14:30
+[8/1/2026 7:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  TAKEUSDT  [15m]  [FRESH CROSS]
+Price: 0.02792
+EMA7=0.029739  EMA25=0.03074  EMA50=0.030751
+EMA25 gap: -0.035%   RSI: 30.1
+Vol: 2.0×avg   Slope: -0.771%
+Filters: 9/9 ✓
+Closed: 2026-08-01 15:45
+[8/1/2026 7:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SNDKUSDT  [1h]  [PRE-TOUCH]
+Price: 1215.5
+EMA7=1221.2  EMA25=1230.2  EMA50=1227
+EMA25 gap: +0.257%   RSI: 41.8
+Vol: 1.0×avg   Slope: -0.085%
+Filters: 9/9 ✓
+Closed: 2026-08-01 15:00
+[8/1/2026 7:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  DRAMUSDT  [1h]  [PRE-TOUCH]
+Price: 49.93
+EMA7=50.147  EMA25=50.519  EMA50=50.502
+EMA25 gap: +0.034%   RSI: 39.9
+Vol: 0.9×avg   Slope: -0.134%
+Filters: 9/9 ✓
+Closed: 2026-08-01 15:00
+[8/1/2026 7:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SAMSUNGUSDT  [1h]  [PRE-TOUCH]
+Price: 163.47
+EMA7=163.27  EMA25=164.46  EMA50=164.36
+EMA25 gap: +0.063%   RSI: 44.5
+Vol: 1.6×avg   Slope: -0.117%
+Filters: 9/9 ✓
+Closed: 2026-08-01 15:00
+[8/1/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SNDKUSDT  [1h]  [PRE-TOUCH]
+Price: 1210.1
+EMA7=1217.5  EMA25=1227.6  EMA50=1225.9
+EMA25 gap: +0.139%   RSI: 39.5
+Vol: 1.8×avg   Slope: -0.171%
+Filters: 9/9 ✓
+Closed: 2026-08-01 17:00
+[8/1/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INTCUSDT  [1h]  [PRE-TOUCH]
+Price: 89.95
+EMA7=90.256  EMA25=90.681  EMA50=90.578
+EMA25 gap: +0.114%   RSI: 40.4
+Vol: 1.4×avg   Slope: -0.087%
+Filters: 9/9 ✓
+Closed: 2026-08-01 17:00
+[8/1/2026 9:01 PM] Cross_pattern_boy: 🟢 ▲ UP  ONUSDT  [1h]  [PRE-TOUCH]
+Price: 0.27263
+EMA7=0.25463  EMA25=0.25038  EMA50=0.25043
+EMA25 gap: -0.020%   RSI: 61.6
+Vol: 1.9×avg   Slope: +0.364%
+Filters: 9/9 ✓
+Closed: 2026-08-01 17:00
+[8/1/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SNDKUSDT  [1h]  [FRESH CROSS]
+Price: 1195.5
+EMA7=1210.8  EMA25=1224  EMA50=1224.2
+EMA25 gap: -0.016%   RSI: 33.6
+Vol: 4.2×avg   Slope: -0.268%
+Filters: 9/9 ✓
+Closed: 2026-08-01 19:00
+[8/1/2026 11:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SKHYUSDT  [1h]  [PRE-TOUCH]
+Price: 142.35
+EMA7=143.97  EMA25=145.31  EMA50=145.08
+EMA25 gap: +0.163%   RSI: 33.5
+Vol: 1.8×avg   Slope: -0.189%
+Filters: 9/9 ✓
+Closed: 2026-08-01 19:00
+[8/1/2026 11:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  INTCUSDT  [1h]  [PRE-TOUCH]
+Price: 89.51
+EMA7=90.016  EMA25=90.541  EMA50=90.514
+EMA25 gap: +0.030%   RSI: 36.2
+Vol: 1.4×avg   Slope: -0.139%
+Filters: 9/9 ✓
+Closed: 2026-08-01 19:00
+[8/1/2026 11:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  MRVLUSDT  [1h]  [PRE-TOUCH]
+Price: 184.33
+EMA7=185.4  EMA25=186.6  EMA50=186.05
+EMA25 gap: +0.291%   RSI: 36.5
+Vol: 1.4×avg   Slope: -0.098%
+Filters: 9/9 ✓
+Closed: 2026-08-01 19:00
+[8/2/2026 1:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SKHYNIXUSDT  [1h]  [PRE-TOUCH]
+Price: 1087.93
+EMA7=1080.4  EMA25=1088.1  EMA50=1085.7
+EMA25 gap: +0.225%   RSI: 49.6
+Vol: 3.1×avg   Slope: -0.172%
+Filters: 9/9 ✓
+Closed: 2026-08-01 21:00
+[8/2/2026 1:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  MRVLUSDT  [1h]  [PRE-TOUCH]
+Price: 185.75
+EMA7=185.29  EMA25=186.37  EMA50=185.98
+EMA25 gap: +0.212%   RSI: 46.1
+Vol: 4.2×avg   Slope: -0.107%
+Filters: 9/9 ✓
+Closed: 2026-08-01 21:00
+[8/2/2026 3:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SKHYNIXUSDT  [1h]  [PRE-TOUCH]
+Price: 1087.11
+EMA7=1083.7  EMA25=1088.1  EMA50=1085.9
+EMA25 gap: +0.207%   RSI: 49.0
+Vol: 1.4×avg   Slope: -0.103%
+Filters: 9/9 ✓
+Closed: 2026-08-01 23:00
+[8/2/2026 3:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  MRVLUSDT  [1h]  [PRE-TOUCH]
+Price: 185.56
+EMA7=185.48  EMA25=186.28  EMA50=185.96
+EMA25 gap: +0.171%   RSI: 45.2
+Vol: 1.3×avg   Slope: -0.089%
+Filters: 9/9 ✓
+Closed: 2026-08-01 23:00
+[8/2/2026 4:15 AM] Cross_pattern_boy: 🟢 ▲ UP  GIGGLEUSDT  [15m]  [PRE-TOUCH]
+Price: 43.48
+EMA7=42.747  EMA25=41.806  EMA50=41.926
+EMA25 gap: -0.287%   RSI: 67.6
+Vol: 3.0×avg   Slope: +0.533%
+Filters: 9/9 ✓
+Closed: 2026-08-02 01:00
+[8/2/2026 4:45 AM] Cross_pattern_boy: 🟢 ▲ UP  GIGGLEUSDT  [15m]  [PRE-TOUCH]
+Price: 42.75
+EMA7=42.953  EMA25=42.023  EMA50=42.03
+EMA25 gap: -0.018%   RSI: 57.0
+Vol: 2.0×avg   Slope: +0.549%
+Filters: 9/9 ✓
+Closed: 2026-08-02 01:30
+[8/2/2026 4:45 AM] Cross_pattern_boy: 🟢 ▲ UP  TLMUSDT  [15m]  [PRE-TOUCH]
+Price: 0.00163
+EMA7=0.0016336  EMA25=0.0016253  EMA50=0.0016295
+EMA25 gap: -0.257%   RSI: 53.1
+Vol: 1.8×avg   Slope: +0.077%
+Filters: 9/9 ✓
+Closed: 2026-08-02 01:30
+[8/2/2026 6:45 AM] Cross_pattern_boy: 🟢 ▲ UP  ICNTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1274
+EMA7=0.1253  EMA25=0.12448  EMA50=0.12468
+EMA25 gap: -0.167%   RSI: 66.0
+Vol: 2.1×avg   Slope: +0.070%
+Filters: 9/9 ✓
+Closed: 2026-08-02 03:30
+[8/2/2026 7:15 AM] Cross_pattern_boy: 🟢 ▲ UP  ICNTUSDT  [15m]  [FRESH CROSS]
+Price: 0.1275
+EMA7=0.12623  EMA25=0.12491  EMA50=0.12489
+EMA25 gap: +0.013%   RSI: 66.1
+Vol: 1.0×avg   Slope: +0.265%
+Filters: 9/9 ✓
+Closed: 2026-08-02 04:00
+[8/2/2026 9:46 AM] Cross_pattern_boy: 🟢 ▲ UP  TAKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02839
+EMA7=0.028194  EMA25=0.027929  EMA50=0.027999
+EMA25 gap: -0.248%   RSI: 65.1
+Vol: 1.2×avg   Slope: +0.200%
+Filters: 9/9 ✓
+Closed: 2026-08-02 06:30
+[8/2/2026 10:16 AM] Cross_pattern_boy: 🟢 ▲ UP  TAKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02866
+EMA7=0.028343  EMA25=0.028017  EMA50=0.028039
+EMA25 gap: -0.078%   RSI: 70.2
+Vol: 2.7×avg   Slope: +0.281%
+Filters: 9/9 ✓
+Closed: 2026-08-02 07:00
+[8/2/2026 11:01 AM] Cross_pattern_boy: 🟢 ▲ UP  RIFUSDT  [1h]  [PRE-TOUCH]
+Price: 0.09146
+EMA7=0.088578  EMA25=0.08732  EMA50=0.08733
+EMA25 gap: -0.012%   RSI: 69.8
+Vol: 3.6×avg   Slope: +0.366%
+Filters: 9/9 ✓
+Closed: 2026-08-02 07:00
+[8/2/2026 1:01 PM] Cross_pattern_boy: 🟢 ▲ UP  LINKUSDT  [1h]  [FRESH CROSS]
+Price: 8.342
+EMA7=8.3232  EMA25=8.2131  EMA50=8.2113
+EMA25 gap: +0.022%   RSI: 68.7
+Vol: 1.9×avg   Slope: +0.433%
+Filters: 9/9 ✓
+Closed: 2026-08-02 09:00
+[8/2/2026 1:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  TLMUSDT  [1h]  [PRE-TOUCH]
+Price: 0.00161
+EMA7=0.0016136  EMA25=0.0016234  EMA50=0.0016229
+EMA25 gap: +0.033%   RSI: 47.2
+Vol: 1.2×avg   Slope: -0.164%
+Filters: 9/9 ✓
+Closed: 2026-08-02 09:00
+[8/2/2026 2:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  1000SATSUSDT  [15m]  [FRESH CROSS]
+Price: 1.057e-05
+EMA7=1.077e-05  EMA25=1.1118e-05  EMA50=1.1126e-05
+EMA25 gap: -0.072%   RSI: 31.5
+Vol: 1.0×avg   Slope: -1.007%
+Filters: 9/9 ✓
+Closed: 2026-08-02 11:00
+[8/2/2026 3:00 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ONUSDT  [15m]  [PRE-TOUCH]
+Price: 0.25528
+EMA7=0.26515  EMA25=0.27025  EMA50=0.27021
+EMA25 gap: +0.016%   RSI: 31.3
+Vol: 2.1×avg   Slope: -0.455%
+Filters: 9/9 ✓
+Closed: 2026-08-02 11:45
+[8/2/2026 4:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  LITUSDT  [15m]  [PRE-TOUCH]
+Price: 2.0616
+EMA7=2.0665  EMA25=2.0845  EMA50=2.0843
+EMA25 gap: +0.007%   RSI: 34.3
+Vol: 1.5×avg   Slope: -0.239%
+Filters: 9/9 ✓
+Closed: 2026-08-02 13:30
+[8/2/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  UBUSDT  [1h]  [FRESH CROSS]
+Price: 0.14238
+EMA7=0.1485  EMA25=0.15892  EMA50=0.15903
+EMA25 gap: -0.070%   RSI: 35.3
+Vol: 4.0×avg   Slope: -2.247%
+Filters: 9/9 ✓
+Closed: 2026-08-02 13:00
+[8/2/2026 7:15 PM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0049139
+EMA7=0.0047661  EMA25=0.0045497  EMA50=0.0045517
+EMA25 gap: -0.043%   RSI: 63.7
+Vol: 4.4×avg   Slope: +1.376%
+Filters: 9/9 ✓
+Closed: 2026-08-02 16:00
+[8/2/2026 7:15 PM] Cross_pattern_boy: 🟢 ▲ UP  FIGHTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.003318
+EMA7=0.0032952  EMA25=0.003267  EMA50=0.0032686
+EMA25 gap: -0.049%   RSI: 64.2
+Vol: 2.2×avg   Slope: +0.289%
+Filters: 9/9 ✓
+Closed: 2026-08-02 16:00
+[8/2/2026 7:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  CAPUSDT  [15m]  [PRE-TOUCH]
+Price: 0.03104
+EMA7=0.03128  EMA25=0.031695  EMA50=0.031656
+EMA25 gap: +0.122%   RSI: 38.5
+Vol: 1.2×avg   Slope: -0.260%
+Filters: 9/9 ✓
+Closed: 2026-08-02 16:00
+[8/2/2026 11:15 PM] Cross_pattern_boy: 🟢 ▲ UP  IDOLUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0233
+EMA7=0.022957  EMA25=0.022506  EMA50=0.022532
+EMA25 gap: -0.115%   RSI: 62.3
+Vol: 1.2×avg   Slope: +0.522%
+Filters: 9/9 ✓
+Closed: 2026-08-02 20:00
+[8/3/2026 12:45 AM] Cross_pattern_boy: 🟢 ▲ UP  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0047086
+EMA7=0.0045692  EMA25=0.0045221  EMA50=0.0045271
+EMA25 gap: -0.111%   RSI: 61.0
+Vol: 1.6×avg   Slope: +0.175%
+Filters: 9/9 ✓
+Closed: 2026-08-02 21:30
+[8/3/2026 12:45 AM] Cross_pattern_boy: 🟢 ▲ UP  1000SATSUSDT  [15m]  [PRE-TOUCH]
+Price: 1.071e-05
+EMA7=1.0751e-05  EMA25=1.0707e-05  EMA50=1.0739e-05
+EMA25 gap: -0.297%   RSI: 50.3
+Vol: 1.8×avg   Slope: +0.095%
+Filters: 9/9 ✓
+Closed: 2026-08-02 21:30
+[8/3/2026 2:45 AM] Cross_pattern_boy: 🟢 ▲ UP  1000RATSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0595
+EMA7=0.05766  EMA25=0.05504  EMA50=0.055046
+EMA25 gap: -0.012%   RSI: 69.7
+Vol: 1.6×avg   Slope: +1.299%
+Filters: 9/9 ✓
+Closed: 2026-08-02 23:30
+[8/3/2026 3:02 AM] Cross_pattern_boy: 🟢 ▲ UP  INJUSDT  [4h]  [PRE-TOUCH]
+Price: 5.069
+EMA7=4.9665  EMA25=4.8885  EMA50=4.8938
+EMA25 gap: -0.108%   RSI: 67.8
+Vol: 1.5×avg   Slope: +0.385%
+Filters: 9/9 ✓
+Closed: 2026-08-02 20:00
+[8/3/2026 5:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ORDIUSDT  [1h]  [PRE-TOUCH]
+Price: 3.491
+EMA7=3.5175  EMA25=3.5542  EMA50=3.5451
+EMA25 gap: +0.258%   RSI: 39.1
+Vol: 2.5×avg   Slope: -0.197%
+Filters: 9/9 ✓
+Closed: 2026-08-03 01:00
+[8/3/2026 5:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  USUSDT  [15m]  [FRESH CROSS]
+Price: 0.051676
+EMA7=0.052516  EMA25=0.054196  EMA50=0.054212
+EMA25 gap: -0.031%   RSI: 32.2
+Vol: 1.2×avg   Slope: -0.843%
+Filters: 9/9 ✓
+Closed: 2026-08-03 02:30
+[8/3/2026 6:45 AM] Cross_pattern_boy: 🟢 ▲ UP  EULUSDT  [15m]  [PRE-TOUCH]
+Price: 1.4825
+EMA7=1.4521  EMA25=1.4325  EMA50=1.4345
+EMA25 gap: -0.142%   RSI: 71.1
+Vol: 2.5×avg   Slope: +0.254%
+Filters: 9/9 ✓
+Closed: 2026-08-03 03:30
+[8/3/2026 7:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ORDIUSDT  [1h]  [PRE-TOUCH]
+Price: 3.496
+EMA7=3.5058  EMA25=3.5448  EMA50=3.5409
+EMA25 gap: +0.110%   RSI: 40.7
+Vol: 1.4×avg   Slope: -0.211%
+Filters: 9/9 ✓
+Closed: 2026-08-03 03:00
+[8/3/2026 9:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ORDIUSDT  [1h]  [PRE-TOUCH]
+Price: 3.495
+EMA7=3.5018  EMA25=3.5377  EMA50=3.5375
+EMA25 gap: +0.006%   RSI: 40.7
+Vol: 1.3×avg   Slope: -0.277%
+Filters: 9/9 ✓
+Closed: 2026-08-03 05:00
+[8/3/2026 12:16 PM] Cross_pattern_boy: 🟢 ▲ UP  ESPUSDT  [15m]  [FRESH CROSS]
+Price: 0.06661
+EMA7=0.065842  EMA25=0.064609  EMA50=0.064578
+EMA25 gap: +0.048%   RSI: 65.1
+Vol: 1.6×avg   Slope: +0.500%
+Filters: 9/9 ✓
+Closed: 2026-08-03 09:00
+[8/3/2026 1:45 PM] Cross_pattern_boy: 🟢 ▲ UP  PUMPUSDT  [15m]  [PRE-TOUCH]
+Price: 0.002121
+EMA7=0.0021148  EMA25=0.0020958  EMA50=0.0020975
+EMA25 gap: -0.082%   RSI: 64.1
+Vol: 1.2×avg   Slope: +0.304%
+Filters: 9/9 ✓
+Closed: 2026-08-03 10:30
+[8/3/2026 8:46 PM] Cross_pattern_boy: 🟢 ▲ UP  FHEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.02304
+EMA7=0.022676  EMA25=0.022448  EMA50=0.022484
+EMA25 gap: -0.159%   RSI: 67.5
+Vol: 1.6×avg   Slope: +0.239%
+Filters: 9/9 ✓
+Closed: 2026-08-03 17:30
+[8/3/2026 9:16 PM] Cross_pattern_boy: 🟢 ▲ UP  EPICUSDT  [15m]  [PRE-TOUCH]
+Price: 0.9027
+EMA7=0.89808  EMA25=0.89372  EMA50=0.89403
+EMA25 gap: -0.034%   RSI: 56.2
+Vol: 1.6×avg   Slope: +0.078%
+Filters: 9/9 ✓
+Closed: 2026-08-03 18:00
+[8/3/2026 9:16 PM] Cross_pattern_boy: 🟢 ▲ UP  FHEUSDT  [15m]  [FRESH CROSS]
+Price: 0.02312
+EMA7=0.02285  EMA25=0.02254  EMA50=0.022529
+EMA25 gap: +0.049%   RSI: 68.5
+Vol: 1.5×avg   Slope: +0.449%
+Filters: 9/9 ✓
+Closed: 2026-08-03 18:00
+[8/3/2026 9:23 PM] Khaled Sherif: Epic usdt
+[8/3/2026 9:25 PM] Cross_pattern_boy: 🟢 ▲ UP  LITEUSDT  [4h]  [PRE-TOUCH]
+Price: 763.45
+EMA7=730.62  EMA25=716.2  EMA50=718.03
+EMA25 gap: -0.256%   RSI: 64.3
+Vol: 8.2×avg   Slope: +0.393%
+Filters: 9/9 ✓
+Closed: 2026-08-03 12:00
+[8/3/2026 9:46 PM] Cross_pattern_boy: 🟢 ▲ UP  MANTRAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.005649
+EMA7=0.00562  EMA25=0.0055887  EMA50=0.0056
+EMA25 gap: -0.203%   RSI: 66.6
+Vol: 1.0×avg   Slope: +0.101%
+Filters: 9/9 ✓
+Closed: 2026-08-03 18:30
+[8/3/2026 10:15 PM] Cross_pattern_boy: 🟢 ▲ UP  SOXLUSDT  [15m]  [PRE-TOUCH]
+Price: 116.56
+EMA7=116.32  EMA25=114.11  EMA50=114.14
+EMA25 gap: -0.025%   RSI: 63.0
+Vol: 1.3×avg   Slope: +0.564%
+Filters: 9/9 ✓
+Closed: 2026-08-03 19:00
+[8/3/2026 10:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SOXSUSDT  [15m]  [FRESH CROSS]
+Price: 53.35
+EMA7=53.457  EMA25=54.545  EMA50=54.556
+EMA25 gap: -0.021%   RSI: 37.5
+Vol: 1.0×avg   Slope: -0.586%
+Filters: 9/9 ✓
+Closed: 2026-08-03 19:00
+[8/3/2026 10:16 PM] Cross_pattern_boy: 🟢 ▲ UP  MANTRAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.005623
+EMA7=0.0056256  EMA25=0.0055954  EMA50=0.0056027
+EMA25 gap: -0.130%   RSI: 57.9
+Vol: 2.3×avg   Slope: +0.150%
+Filters: 9/9 ✓
+Closed: 2026-08-03 19:00
+[8/3/2026 10:45 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [PRE-TOUCH]
+Price: 0.26501
+EMA7=0.26788  EMA25=0.26871  EMA50=0.26851
+EMA25 gap: +0.074%   RSI: 43.4
+Vol: 1.0×avg   Slope: -0.100%
+Filters: 9/9 ✓
+Closed: 2026-08-03 19:30
+[8/3/2026 11:02 PM] Cross_pattern_boy: 🟢 ▲ UP  VICUSDT  [4h]  [FRESH CROSS]
+Price: 0.04664
+EMA7=0.038514  EMA25=0.035438  EMA50=0.035378
+EMA25 gap: +0.171%   RSI: 69.3
+Vol: 4.3×avg   Slope: +1.015%
+Filters: 9/9 ✓
+Closed: 2026-08-03 16:00
+[8/3/2026 11:02 PM] Cross_pattern_boy: 🟢 ▲ UP  LITEUSDT  [4h]  [FRESH CROSS]
+Price: 782.63
+EMA7=743.62  EMA25=721.31  EMA50=720.57
+EMA25 gap: +0.103%   RSI: 68.0
+Vol: 1.4×avg   Slope: +0.639%
+Filters: 9/9 ✓
+Closed: 2026-08-03 16:00
+[8/3/2026 11:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ZAMAUSDT  [15m]  [FRESH CROSS]
+Price: 0.05036
+EMA7=0.050548  EMA25=0.050944  EMA50=0.050954
+EMA25 gap: -0.020%   RSI: 34.1
+Vol: 1.6×avg   Slope: -0.245%
+Filters: 9/9 ✓
+Closed: 2026-08-03 20:30
+[8/4/2026 12:46 AM] Cross_pattern_boy: 🟢 ▲ UP  ONUSDT  [15m]  [PRE-TOUCH]
+Price: 0.24388
+EMA7=0.24081  EMA25=0.23266  EMA50=0.23288
+EMA25 gap: -0.096%   RSI: 64.8
+Vol: 1.7×avg   Slope: +1.414%
+Filters: 9/9 ✓
+Closed: 2026-08-03 21:30
+[8/4/2026 1:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  MANTRAUSDT  [1h]  [PRE-TOUCH]
+Price: 0.005566
+EMA7=0.005582  EMA25=0.0056251  EMA50=0.005609
+EMA25 gap: +0.286%   RSI: 43.4
+Vol: 1.2×avg   Slope: -0.058%
+Filters: 9/9 ✓
+Closed: 2026-08-03 21:00
+[8/4/2026 3:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  MANTRAUSDT  [1h]  [PRE-TOUCH]
+Price: 0.005475
+EMA7=0.0055511  EMA25=0.0056089  EMA50=0.0056019
+EMA25 gap: +0.125%   RSI: 35.9
+Vol: 2.7×avg   Slope: -0.199%
+Filters: 9/9 ✓
+Closed: 2026-08-03 23:00
+[8/4/2026 3:02 AM] Cross_pattern_boy: 🔴 ▼ DOWN  HYPERUSDT  [1h]  [PRE-TOUCH]
+Price: 0.06163
+EMA7=0.062129  EMA25=0.062566  EMA50=0.06247
+EMA25 gap: +0.154%   RSI: 41.7
+Vol: 1.4×avg   Slope: -0.103%
+Filters: 9/9 ✓
+Closed: 2026-08-03 23:00
+[8/4/2026 8:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  KORUUSDT  [15m]  [PRE-TOUCH]
+Price: 15.55
+EMA7=15.67  EMA25=15.9  EMA50=15.891
+EMA25 gap: +0.062%   RSI: 39.4
+Vol: 1.6×avg   Slope: -0.385%
+Filters: 9/9 ✓
+Closed: 2026-08-04 05:00
+[8/4/2026 11:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [FRESH CROSS]
+Price: 2.182
+EMA7=2.1912  EMA25=2.207  EMA50=2.2071
+EMA25 gap: -0.006%   RSI: 36.4
+Vol: 2.0×avg   Slope: -0.227%
+Filters: 9/9 ✓
+Closed: 2026-08-04 08:00
+[8/4/2026 3:16 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ONUSDT  [15m]  [FRESH CROSS]
+Price: 0.24162
+EMA7=0.24577  EMA25=0.24973  EMA50=0.24979
+EMA25 gap: -0.022%   RSI: 38.7
+Vol: 1.4×avg   Slope: -0.358%
+Filters: 9/9 ✓
+Closed: 2026-08-04 12:00
+[8/4/2026 4:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  AXTIUSDT  [15m]  [FRESH CROSS]
+Price: 64.57
+EMA7=67.529  EMA25=70.294  EMA50=70.375
+EMA25 gap: -0.116%   RSI: 32.4
+Vol: 1.6×avg   Slope: -0.985%
+Filters: 9/9 ✓
+Closed: 2026-08-04 13:00
+[8/4/2026 4:46 PM] Cross_pattern_boy: 🔴 ▼ DOWN  VANRYUSDT  [15m]  [PRE-TOUCH]
+Price: 0.003478
+EMA7=0.0035794  EMA25=0.0036751  EMA50=0.0036666
+EMA25 gap: +0.231%   RSI: 28.0
+Vol: 1.6×avg   Slope: -0.643%
+Filters: 9/9 ✓
+Closed: 2026-08-04 13:30
+[8/4/2026 7:01 PM] Cross_pattern_boy: 🟢 ▲ UP  COTIUSDT  [1h]  [PRE-TOUCH]
+Price: 0.013494
+EMA7=0.013257  EMA25=0.012543  EMA50=0.01257
+EMA25 gap: -0.216%   RSI: 63.5
+Vol: 1.6×avg   Slope: +1.558%
+Filters: 9/9 ✓
+Closed: 2026-08-04 15:00
+[8/4/2026 7:02 PM] Cross_pattern_boy: 🟢 ▲ UP  ZECUSDT  [4h]  [PRE-TOUCH]
+Price: 498.39
+EMA7=487.97  EMA25=478.95  EMA50=479.8
+EMA25 gap: -0.176%   RSI: 65.6
+Vol: 2.9×avg   Slope: +0.397%
+Filters: 9/9 ✓
+Closed: 2026-08-04 12:00
+[8/4/2026 11:02 PM] Cross_pattern_boy: 🟢 ▲ UP  STOUSDT  [4h]  [FRESH CROSS]
+Price: 0.04247
+EMA7=0.040696  EMA25=0.038396  EMA50=0.038379
+EMA25 gap: +0.043%   RSI: 61.1
+Vol: 9.0×avg   Slope: +1.495%
+Filters: 9/9 ✓
+Closed: 2026-08-04 16:00
+[8/5/2026 6:16 AM] Cross_pattern_boy: 🟢 ▲ UP  ONUSDT  [15m]  [PRE-TOUCH]
+Price: 0.24303
+EMA7=0.2414  EMA25=0.23817  EMA50=0.23876
+EMA25 gap: -0.246%   RSI: 67.8
+Vol: 2.6×avg   Slope: +0.336%
+Filters: 9/9 ✓
+Closed: 2026-08-05 03:00
+[8/5/2026 7:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  BANKUSDT  [15m]  [PRE-TOUCH]
+Price: 0.04857
+EMA7=0.051195  EMA25=0.052305  EMA50=0.052163
+EMA25 gap: +0.273%   RSI: 30.2
+Vol: 2.8×avg   Slope: -0.541%
+Filters: 9/9 ✓
+Closed: 2026-08-05 04:30
+[8/5/2026 8:15 AM] Cross_pattern_boy: 🟢 ▲ UP  AXTIUSDT  [15m]  [FRESH CROSS]
+Price: 67.39
+EMA7=66.978  EMA25=65.654  EMA50=65.642
+EMA25 gap: +0.019%   RSI: 67.8
+Vol: 2.3×avg   Slope: +0.631%
+Filters: 9/9 ✓
+Closed: 2026-08-05 05:00
+[8/5/2026 11:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DEXEUSDT  [15m]  [FRESH CROSS]
+Price: 2.274
+EMA7=2.2929  EMA25=2.3233  EMA50=2.3234
+EMA25 gap: -0.004%   RSI: 33.2
+Vol: 2.0×avg   Slope: -0.311%
+Filters: 9/9 ✓
+Closed: 2026-08-05 08:00
+[8/5/2026 3:01 PM] Cross_pattern_boy: 🟢 ▲ UP  ONUSDT  [1h]  [PRE-TOUCH]
+Price: 0.25306
+EMA7=0.24632  EMA25=0.24339  EMA50=0.24386
+EMA25 gap: -0.191%   RSI: 66.4
+Vol: 1.8×avg   Slope: +0.224%
+Filters: 9/9 ✓
+Closed: 2026-08-05 11:00
+[8/5/2026 3:02 PM] Cross_pattern_boy: 🟢 ▲ UP  SKRUSDT  [4h]  [FRESH CROSS]
+Price: 0.008848
+EMA7=0.0081854  EMA25=0.0073213  EMA50=0.0072901
+EMA25 gap: +0.428%   RSI: 68.5
+Vol: 4.9×avg   Slope: +3.496%
+Filters: 9/9 ✓
+Closed: 2026-08-05 08:00
+[8/5/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  WLDUSDT  [1h]  [PRE-TOUCH]
+Price: 0.3169
+EMA7=0.31925  EMA25=0.32067  EMA50=0.32025
+EMA25 gap: +0.129%   RSI: 37.0
+Vol: 4.7×avg   Slope: -0.093%
+Filters: 9/9 ✓
+Closed: 2026-08-05 13:00
+[8/5/2026 5:15 PM] Cross_pattern_boy: 🟢 ▲ UP  AMDUSDT  [15m]  [PRE-TOUCH]
+Price: 488.75
+EMA7=486.11  EMA25=480.63  EMA50=481.28
+EMA25 gap: -0.135%   RSI: 61.9
+Vol: 3.0×avg   Slope: +0.289%
+Filters: 9/9 ✓
+Closed: 2026-08-05 14:00
+[8/5/2026 7:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  WLDUSDT  [1h]  [PRE-TOUCH]
+Price: 0.3163
+EMA7=0.3179  EMA25=0.32  EMA50=0.31994
+EMA25 gap: +0.019%   RSI: 36.2
+Vol: 3.0×avg   Slope: -0.172%
+Filters: 9/9 ✓
+Closed: 2026-08-05 15:00
+[8/5/2026 7:02 PM] Cross_pattern_boy: 🟢 ▲ UP  UNIUSDT  [1h]  [PRE-TOUCH]
+Price: 4.015
+EMA7=3.9957  EMA25=3.9404  EMA50=3.9483
+EMA25 gap: -0.201%   RSI: 64.2
+Vol: 4.4×avg   Slope: +0.319%
+Filters: 9/9 ✓
+Closed: 2026-08-05 15:00
+[8/5/2026 8:31 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ALLOUSDT  [15m]  [FRESH CROSS]
+Price: 0.25821
+EMA7=0.25881  EMA25=0.25968  EMA50=0.2597
+EMA25 gap: -0.006%   RSI: 44.1
+Vol: 0.9×avg   Slope: -0.079%
+Filters: 9/9 ✓
+Closed: 2026-08-05 17:15
+[8/5/2026 9:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  SPCXUSDT  [1h]  [PRE-TOUCH]
+Price: 111.22
+EMA7=113.16  EMA25=114.74  EMA50=114.7
+EMA25 gap: +0.034%   RSI: 37.6
+Vol: 2.2×avg   Slope: -0.271%
+Filters: 9/9 ✓
+Closed: 2026-08-05 17:00
+[8/6/2026 3:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  GIGGLEUSDT  [15m]  [PRE-TOUCH]
+Price: 34.03
+EMA7=34.177  EMA25=34.582  EMA50=34.491
+EMA25 gap: +0.262%   RSI: 39.2
+Vol: 1.6×avg   Slope: -0.297%
+Filters: 9/9 ✓
+Closed: 2026-08-06 00:00
+[8/6/2026 3:46 AM] Cross_pattern_boy: 🔴 ▼ DOWN  GIGGLEUSDT  [15m]  [PRE-TOUCH]
+Price: 34.17
+EMA7=34.159  EMA25=34.515  EMA50=34.464
+EMA25 gap: +0.150%   RSI: 42.4
+Vol: 1.6×avg   Slope: -0.270%
+Filters: 9/9 ✓
+Closed: 2026-08-06 00:30
+[8/6/2026 4:00 AM] Cross_pattern_boy: 🔴 ▼ DOWN  ONUSDT  [15m]  [PRE-TOUCH]
+Price: 0.25473
+EMA7=0.27195  EMA25=0.30472  EMA50=0.30467
+EMA25 gap: +0.019%   RSI: 29.8
+Vol: 1.0×avg   Slope: -2.810%
+Filters: 9/9 ✓
+Closed: 2026-08-06 00:45
+[8/6/2026 4:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  GIGGLEUSDT  [15m]  [PRE-TOUCH]
+Price: 34.08
+EMA7=34.151  EMA25=34.461  EMA50=34.439
+EMA25 gap: +0.062%   RSI: 41.1
+Vol: 1.1×avg   Slope: -0.205%
+Filters: 9/9 ✓
+Closed: 2026-08-06 01:00
+[8/6/2026 4:31 AM] Cross_pattern_boy: 🔴 ▼ DOWN  VANRYUSDT  [15m]  [PRE-TOUCH]
+Price: 0.003556
+EMA7=0.0035786  EMA25=0.0035923  EMA50=0.0035915
+EMA25 gap: +0.021%   RSI: 41.1
+Vol: 1.8×avg   Slope: -0.080%
+Filters: 9/9 ✓
+Closed: 2026-08-06 01:15
+[8/6/2026 8:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  UBUSDT  [15m]  [PRE-TOUCH]
+Price: 0.13092
+EMA7=0.13412  EMA25=0.13932  EMA50=0.1391
+EMA25 gap: +0.162%   RSI: 36.5
+Vol: 1.7×avg   Slope: -0.984%
+Filters: 9/9 ✓
+Closed: 2026-08-06 05:00
+[8/6/2026 8:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  1000RATSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.04704
+EMA7=0.04972  EMA25=0.051618  EMA50=0.051467
+EMA25 gap: +0.293%   RSI: 32.2
+Vol: 3.1×avg   Slope: -1.040%
+Filters: 9/9 ✓
+Closed: 2026-08-06 05:00
+[8/6/2026 9:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  KOMAUSDT  [15m]  [PRE-TOUCH]
+Price: 0.012583
+EMA7=0.013007  EMA25=0.013656  EMA50=0.013646
+EMA25 gap: +0.075%   RSI: 32.9
+Vol: 1.5×avg   Slope: -1.606%
+Filters: 9/9 ✓
+Closed: 2026-08-06 06:30
+[8/6/2026 12:45 PM] Cross_pattern_boy: 🟢 ▲ UP  HOMEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.009498
+EMA7=0.0091511  EMA25=0.0089814  EMA50=0.0089929
+EMA25 gap: -0.128%   RSI: 68.6
+Vol: 3.4×avg   Slope: +0.437%
+Filters: 9/9 ✓
+Closed: 2026-08-06 09:30
+[8/6/2026 3:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  MUUSDT  [1h]  [PRE-TOUCH]
+Price: 857.27
+EMA7=865.74  EMA25=877.64  EMA50=876.54
+EMA25 gap: +0.126%   RSI: 32.6
+Vol: 3.1×avg   Slope: -0.309%
+Filters: 9/9 ✓
+Closed: 2026-08-06 11:00
+[8/6/2026 3:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  MUUUSDT  [1h]  [PRE-TOUCH]
+Price: 25.38
+EMA7=25.916  EMA25=26.661  EMA50=26.637
+EMA25 gap: +0.091%   RSI: 32.5
+Vol: 3.1×avg   Slope: -0.673%
+Filters: 9/9 ✓
+Closed: 2026-08-06 11:00
+[8/6/2026 3:30 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ESPORTSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.01904
+EMA7=0.0198  EMA25=0.020584  EMA50=0.020536
+EMA25 gap: +0.234%   RSI: 29.2
+Vol: 3.9×avg   Slope: -0.952%
+Filters: 9/9 ✓
+Closed: 2026-08-06 12:15
+[8/6/2026 5:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  CRCLUSDT  [1h]  [PRE-TOUCH]
+Price: 62.17
+EMA7=62.197  EMA25=62.368  EMA50=62.34
+EMA25 gap: +0.045%   RSI: 46.7
+Vol: 11.2×avg   Slope: -0.053%
+Filters: 9/9 ✓
+Closed: 2026-08-06 13:00
+[8/6/2026 7:02 PM] Cross_pattern_boy: 🟢 ▲ UP  LTCUSDT  [4h]  [PRE-TOUCH]
+Price: 45.67
+EMA7=45.184  EMA25=44.872  EMA50=45.005
+EMA25 gap: -0.295%   RSI: 69.7
+Vol: 3.3×avg   Slope: +0.127%
+Filters: 9/9 ✓
+Closed: 2026-08-06 12:00
+[8/6/2026 11:02 PM] Cross_pattern_boy: 🟢 ▲ UP  LITUSDT  [4h]  [FRESH CROSS]
+Price: 2.2853
+EMA7=2.1986  EMA25=2.1289  EMA50=2.1258
+EMA25 gap: +0.146%   RSI: 71.7
+Vol: 2.0×avg   Slope: +0.874%
+Filters: 9/9 ✓
+Closed: 2026-08-06 16:00
+[8/7/2026 2:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  AKEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0041356
+EMA7=0.0041454  EMA25=0.004175  EMA50=0.004166
+EMA25 gap: +0.217%   RSI: 41.3
+Vol: 1.3×avg   Slope: -0.149%
+Filters: 9/9 ✓
+Closed: 2026-08-06 23:30
+[8/7/2026 3:02 AM] Cross_pattern_boy: 🟢 ▲ UP  LTCUSDT  [4h]  [PRE-TOUCH]
+Price: 45.42
+EMA7=45.345  EMA25=44.975  EMA50=45.049
+EMA25 gap: -0.163%   RSI: 60.9
+Vol: 1.2×avg   Slope: +0.162%
+Filters: 9/9 ✓
+Closed: 2026-08-06 20:00
+[8/7/2026 3:15 AM] Cross_pattern_boy: 🟢 ▲ UP  BLESSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.025572
+EMA7=0.025107  EMA25=0.024252  EMA50=0.024268
+EMA25 gap: -0.066%   RSI: 64.1
+Vol: 1.7×avg   Slope: +0.972%
+Filters: 9/9 ✓
+Closed: 2026-08-07 00:00
+[8/7/2026 4:45 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SNXXUSDT  [15m]  [PRE-TOUCH]
+Price: 9.73
+EMA7=9.8829  EMA25=9.9728  EMA50=9.9549
+EMA25 gap: +0.181%   RSI: 34.7
+Vol: 1.6×avg   Slope: -0.208%
+Filters: 9/9 ✓
+Closed: 2026-08-07 01:30
+[8/7/2026 5:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SNDKUSDT  [15m]  [PRE-TOUCH]
+Price: 1260.52
+EMA7=1262.6  EMA25=1269.4  EMA50=1269
+EMA25 gap: +0.028%   RSI: 40.4
+Vol: 1.8×avg   Slope: -0.162%
+Filters: 9/9 ✓
+Closed: 2026-08-07 02:00
+[8/7/2026 5:15 AM] Cross_pattern_boy: 🔴 ▼ DOWN  SNXXUSDT  [15m]  [PRE-TOUCH]
+Price: 9.81
+EMA7=9.8379  EMA25=9.9438  EMA50=9.9411
+EMA25 gap: +0.027%   RSI: 41.0
+Vol: 1.9×avg   Slope: -0.334%
+Filters: 9/9 ✓
+Closed: 2026-08-07 02:00
+[8/7/2026 5:31 AM] Cross_pattern_boy: 🟢 ▲ UP  ESPORTSUSDT  [15m]  [PRE-TOUCH]
+Price: 0.01958
+EMA7=0.019055  EMA25=0.018683  EMA50=0.018736
+EMA25 gap: -0.281%   RSI: 70.2
+Vol: 7.1×avg   Slope: +0.385%
+Filters: 9/9 ✓
+Closed: 2026-08-07 02:15
+[8/7/2026 6:00 AM] Cross_pattern_boy: 🔴 ▼ DOWN  MMTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.1648
+EMA7=0.17069  EMA25=0.1733  EMA50=0.17301
+EMA25 gap: +0.168%   RSI: 28.5
+Vol: 1.3×avg   Slope: -0.369%
+Filters: 9/9 ✓
+Closed: 2026-08-07 02:45
+[8/7/2026 6:00 AM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [PRE-TOUCH]
+Price: 0.06984
+EMA7=0.069867  EMA25=0.071393  EMA50=0.071182
+EMA25 gap: +0.295%   RSI: 39.6
+Vol: 1.8×avg   Slope: -0.578%
+Filters: 9/9 ✓
+Closed: 2026-08-07 02:45
+[8/7/2026 6:31 AM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [PRE-TOUCH]
+Price: 0.0706
+EMA7=0.070087  EMA25=0.071237  EMA50=0.071117
+EMA25 gap: +0.169%   RSI: 45.3
+Vol: 1.3×avg   Slope: -0.435%
+Filters: 9/9 ✓
+Closed: 2026-08-07 03:15
+[8/7/2026 7:16 AM] Cross_pattern_boy: 🔴 ▼ DOWN  AKEUSDT  [15m]  [FRESH CROSS]
+Price: 0.004093
+EMA7=0.0041385  EMA25=0.0041647  EMA50=0.0041661
+EMA25 gap: -0.034%   RSI: 38.7
+Vol: 1.6×avg   Slope: -0.110%
+Filters: 9/9 ✓
+Closed: 2026-08-07 04:00
+[8/7/2026 8:01 AM] Cross_pattern_boy: 🔴 ▼ DOWN  DODOXUSDT  [1h]  [PRE-TOUCH]
+Price: 0.02009
+EMA7=0.020615  EMA25=0.02228  EMA50=0.022239
+EMA25 gap: +0.187%   RSI: 32.6
+Vol: 1.3×avg   Slope: -1.753%
+Filters: 9/9 ✓
+Closed: 2026-08-07 04:00
+[8/7/2026 9:31 AM] Cross_pattern_boy: 🔴 ▼ DOWN  RIFUSDT  [15m]  [PRE-TOUCH]
+Price: 0.07046
+EMA7=0.070845  EMA25=0.071243  EMA50=0.071194
+EMA25 gap: +0.069%   RSI: 44.5
+Vol: 1.3×avg   Slope: -0.108%
+Filters: 9/9 ✓
+Closed: 2026-08-07 06:15
+[8/7/2026 11:02 AM] Cross_pattern_boy: 🟢 ▲ UP  LTCUSDT  [4h]  [PRE-TOUCH]
+Price: 45.56
+EMA7=45.413  EMA25=45.052  EMA50=45.083
+EMA25 gap: -0.068%   RSI: 63.5
+Vol: 1.1×avg   Slope: +0.233%
+Filters: 9/9 ✓
+Closed: 2026-08-07 04:00
+[8/7/2026 12:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ESPORTSUSDT  [1h]  [PRE-TOUCH]
+Price: 0.01807
+EMA7=0.018781  EMA25=0.018963  EMA50=0.018939
+EMA25 gap: +0.129%   RSI: 40.5
+Vol: 2.6×avg   Slope: -0.150%
+Filters: 9/9 ✓
+Closed: 2026-08-07 08:00
+[8/7/2026 2:15 PM] Cross_pattern_boy: 🟢 ▲ UP  HOMEUSDT  [15m]  [PRE-TOUCH]
+Price: 0.009418
+EMA7=0.0093278  EMA25=0.0091443  EMA50=0.0091622
+EMA25 gap: -0.196%   RSI: 62.4
+Vol: 1.8×avg   Slope: +0.615%
+Filters: 9/9 ✓
+Closed: 2026-08-07 11:00
+[8/7/2026 2:45 PM] Cross_pattern_boy: 🟢 ▲ UP  HOMEUSDT  [15m]  [FRESH CROSS]
+Price: 0.009505
+EMA7=0.0093849  EMA25=0.0091899  EMA50=0.0091845
+EMA25 gap: +0.059%   RSI: 64.9
+Vol: 2.5×avg   Slope: +0.691%
+Filters: 9/9 ✓
+Closed: 2026-08-07 11:30
+[8/7/2026 5:01 PM] Cross_pattern_boy: 🟢 ▲ UP  MMTUSDT  [15m]  [PRE-TOUCH]
+Price: 0.17
+EMA7=0.16991  EMA25=0.1675  EMA50=0.16753
+EMA25 gap: -0.016%   RSI: 60.8
+Vol: 1.5×avg   Slope: +0.414%
+Filters: 9/9 ✓
+Closed: 2026-08-07 13:45
+[8/7/2026 7:02 PM] Cross_pattern_boy: 🔴 ▼ DOWN  BEUSDT  [1h]  [PRE-TOUCH]
+Price: 219.27
+EMA7=228.95  EMA25=231.96  EMA50=231.45
+EMA25 gap: +0.218%   RSI: 29.7
+Vol: 2.7×avg   Slope: -0.200%
+Filters: 9/9 ✓
+Closed: 2026-08-07 15:00
+[8/7/2026 8:01 PM] Cross_pattern_boy: 🔴 ▼ DOWN  ZBTUSDT  [1h]  [FRESH CROSS]
+Price: 0.11778
+EMA7=0.12161  EMA25=0.13731  EMA50=0.13757
+EMA25 gap: -0.194%   RSI: 33.4
+Vol: 1.2×avg   Slope: -2.891%
+Filters: 9/9 ✓
+Closed: 2026-08-07 16:00
+[8/7/2026 9:15 PM] Cross_pattern_boy: 🔴 ▼ DOWN  HEIUSDT  [15m]  [PRE-TOUCH]
+Price: 0.21162
+EMA7=0.21502  EMA25=0.21584  EMA50=0.21578
+EMA25 gap: +0.029%   RSI: 46.7
+Vol: 1.0×avg   Slope: -0.087%
+Filters: 9/9 ✓
+Closed: 2026-08-07 18:00
+[8/8/2026 3:00 AM] Cross_pattern_boy: 🟢 ▲ UP  RIVERUSDT  [15m]  [PRE-TOUCH]
+Price: 3.072
+EMA7=3.0744  EMA25=3.066  EMA50=3.0662
+EMA25 gap: -0.007%   RSI: 51.5
+Vol: 1.4×avg   Slope: +0.101%
+Filters: 9/9 ✓
+Closed: 2026-08-07 23:45
