@@ -20,7 +20,7 @@ Pure Python stdlib -- NO pip installs.
 
 Usage:
     python portfolio_sim.py --size 25 --max-positions 4 --starting 1000 --leverage 4 --tp 2.5
-    python portfolio_sim.py --size 25
+    python portfolio_sim.py --size 25              # omit --tp to disable take-profit exits
     python portfolio_sim.py --size 10 --max-positions 10 --tp 1.5
 """
 
@@ -145,7 +145,7 @@ def fetch_forward_klines(sig):
         if len(batch) < FETCH_LIMIT:
             break
 
-        next_start = int(batch[-1][0]) + dur
+        next_start = int(batch[-1][6]) + 1 if len(batch[-1]) > 6 else int(batch[-1][0]) + dur
         if next_start <= start:
             break
         start = next_start
@@ -218,6 +218,8 @@ def score(sig, leverage, tp_pct):
         candles = fetch_forward_klines(sig)
     except Exception as exc:
         return dict(sig=sig, result="FETCH_ERROR", detail=str(exc)[:80])
+    if not candles:
+        return dict(sig=sig, result="NO_DATA", detail="no forward candles available")
 
     return evaluate_trade(sig, leverage, tp_pct, candles)
 
@@ -225,7 +227,7 @@ def score(sig, leverage, tp_pct):
 def simulate(signals, starting, size_pct, max_positions, leverage, tp_pct):
     print("Fetching forward price data for each signal...\n")
     trades = []
-    stats = dict(taken=0, skipped_maxpos=0, skipped_samecoin=0, skipped_entry=0, fetch_failed=0)
+    stats = dict(taken=0, skipped_maxpos=0, skipped_samecoin=0, skipped_entry=0, fetch_failed=0, no_data=0)
 
     for i, sig in enumerate(signals):
         print(
@@ -242,6 +244,11 @@ def simulate(signals, starting, size_pct, max_positions, leverage, tp_pct):
         if trade["result"] == "FETCH_ERROR":
             print(f"  ERROR   {trade['detail']}")
             stats["fetch_failed"] += 1
+            time.sleep(REQUEST_DELAY)
+            continue
+        if trade["result"] == "NO_DATA":
+            print(f"  NO_DATA {trade['detail']}")
+            stats["no_data"] += 1
             time.sleep(REQUEST_DELAY)
             continue
 
@@ -291,7 +298,7 @@ def simulate(signals, starting, size_pct, max_positions, leverage, tp_pct):
     return capital, events, stats, trades
 
 
-def print_report(final, starting, events, stats, trades, leverage, size_pct, max_pos, tp_pct):
+def print_report(final, starting, events, stats, trades, leverage, size_pct, max_pos, tp_pct, signal_count):
     print("\n" + "=" * 84)
     print("  PORTFOLIO SIMULATION")
     print(f"  ${starting:,.0f} starting -> {size_pct}% per trade, up to {max_pos} positions")
@@ -303,9 +310,10 @@ def print_report(final, starting, events, stats, trades, leverage, size_pct, max
     print("=" * 84)
 
     closes = [event for event in events if event[1] == "close"]
-    print(f"\n  Signals parsed:      {len(trades) + stats['skipped_entry'] + stats['fetch_failed']}")
+    print(f"\n  Signals parsed:      {signal_count}")
     print(f"  Entry-filtered:      {stats['skipped_entry']}")
     print(f"  Fetch failed:        {stats['fetch_failed']}")
+    print(f"  No forward data:     {stats['no_data']}")
     print(f"  Trades scored:       {len(trades)}")
     print(f"  Trades taken:        {stats['taken']}")
     print(f"  Skipped (max pos):   {stats['skipped_maxpos']}")
@@ -407,7 +415,7 @@ def main():
     )
 
     final, events, stats, trades = simulate(signals, starting, size_pct, max_pos, leverage, tp_pct)
-    print_report(final, starting, events, stats, trades, leverage, size_pct, max_pos, tp_pct)
+    print_report(final, starting, events, stats, trades, leverage, size_pct, max_pos, tp_pct, len(signals))
 
 
 if __name__ == "__main__":

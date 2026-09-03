@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 import portfolio_sim
 
@@ -81,6 +82,25 @@ Closed: 2026-07-19 07:00
         self.assertEqual("EMA_REVERSAL", trade["result"])
         self.assertEqual(3, trade["exit_bar"])
         self.assertAlmostEqual(90.0, trade["exit_price"])
+
+    def test_score_reports_no_data_when_no_forward_candles_exist(self):
+        sig = {
+            "symbol": "TESTUSDT",
+            "tf": "1h",
+            "direction": "LONG",
+            "stage": "PRE-TOUCH",
+            "entry": 101.0,
+            "ema7": 103.0,
+            "ema25": 100.0,
+            "ema50": 99.0,
+            "closed_ms": 0,
+        }
+
+        with patch("portfolio_sim.fetch_forward_klines", return_value=[]):
+            trade = portfolio_sim.score(sig, leverage=4, tp_pct=None)
+
+        self.assertEqual("NO_DATA", trade["result"])
+        self.assertIn("no forward candles", trade["detail"])
 
 
 if __name__ == "__main__":
