@@ -26,6 +26,19 @@ Closed: 2026-07-19 07:00
         self.assertEqual(100.9, signals[0]["ema25"])
         self.assertEqual(100.4, signals[0]["ema50"])
 
+    def test_parse_alerts_keeps_legacy_signal_without_ema_values(self):
+        text = """[7/19/2026 10:15 AM] Cross_pattern_boy: 🟢 ▲ UP  TESTUSDT  [15m]  [PRE-TOUCH]
+Price: 101.25
+Closed: 2026-07-19 07:00
+"""
+
+        signals = portfolio_sim.parse_alerts(text)
+
+        self.assertEqual(1, len(signals))
+        self.assertIsNone(signals[0]["ema7"])
+        self.assertIsNone(signals[0]["ema25"])
+        self.assertIsNone(signals[0]["ema50"])
+
     def test_entry_filter_requires_price_beyond_ema50_buffer(self):
         ok, reason = portfolio_sim.entry_filter(
             {

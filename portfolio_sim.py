@@ -72,7 +72,7 @@ def parse_alerts(text):
         price_match = re.search(rf"Price:\s*({NUMBER_RE})", block)
         ema_match = re.search(rf"EMA7=({NUMBER_RE})\s+EMA25=({NUMBER_RE})\s+EMA50=({NUMBER_RE})", block)
         closed_match = re.search(r"Closed:\s*([\d-]+\s[\d:]+)", block)
-        if not (sym_match and tf_match and price_match and ema_match and closed_match):
+        if not (sym_match and tf_match and price_match and closed_match):
             continue
 
         try:
@@ -82,6 +82,9 @@ def parse_alerts(text):
         except Exception:
             continue
 
+        ema7 = float(ema_match.group(1)) if ema_match else None
+        ema25 = float(ema_match.group(2)) if ema_match else None
+        ema50 = float(ema_match.group(3)) if ema_match else None
         stage = "PRE-TOUCH" if "PRE-TOUCH" in block else "FRESH CROSS"
         signals.append(
             dict(
@@ -90,9 +93,9 @@ def parse_alerts(text):
                 direction=direction,
                 stage=stage,
                 entry=float(price_match.group(1)),
-                ema7=float(ema_match.group(1)),
-                ema25=float(ema_match.group(2)),
-                ema50=float(ema_match.group(3)),
+                ema7=ema7,
+                ema25=ema25,
+                ema50=ema50,
                 closed_ms=closed_ms,
             )
         )
@@ -115,6 +118,8 @@ def ema_step(prev_ema, value, period):
 
 def entry_filter(sig, buffer_pct=DEF_ENTRY_BUFFER_PCT):
     price_buffer = buffer_pct / 100.0
+    if sig["ema7"] is None or sig["ema25"] is None or sig["ema50"] is None:
+        return False, "missing EMA values in signal"
     if sig["direction"] == "LONG":
         if sig["ema7"] <= sig["ema25"]:
             return False, "EMA7 not above EMA25"
