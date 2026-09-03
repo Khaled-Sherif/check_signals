@@ -150,7 +150,7 @@ def fetch_forward_klines(sig):
         if len(batch) < FETCH_LIMIT:
             break
 
-        next_start = int(batch[-1][6]) + 1 if len(batch[-1]) > 6 else int(batch[-1][0]) + dur
+        next_start = int(batch[-1][0]) + dur
         if next_start <= start:
             break
         start = next_start
